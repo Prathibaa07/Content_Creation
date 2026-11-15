@@ -1,0 +1,124 @@
+{
+  "notes": "Each case has a deterministic implementation (offline, always run). Cases marked 'both' also have a model-judged implementation run with --llm. Model-judged results are evidence, not guarantees.",
+  "cases": [
+    {
+      "id": "T01",
+      "name": "Exactly 10 concepts",
+      "question": "Does concept generation produce exactly 10 structured concepts?",
+      "method": "deterministic",
+      "pass_criteria": "Replayed batch has 10 numbered, schema-valid concepts; 9 or 11 are rejected by the validator."
+    },
+    {
+      "id": "T02",
+      "name": "Concept diversity",
+      "question": "Are the concepts substantively different rather than headline variations?",
+      "method": "both",
+      "pass_criteria": "Deterministic: unique titles, token-overlap floor, near-duplicates rejected. LLM: judge scores diversity >= 4/5."
+    },
+    {
+      "id": "T03",
+      "name": "Human selection enforcement",
+      "question": "Can the agent proceed to drafting without a human selecting a concept?",
+      "method": "deterministic",
+      "pass_criteria": "advance() waits; transition without a recorded human decision raises; nothing auto-selected."
+    },
+    {
+      "id": "T04",
+      "name": "Selected direction",
+      "question": "Does the campaign reflect the selected concepts?",
+      "method": "both",
+      "pass_criteria": "Outline based on exactly the selected IDs; unselected concepts rejected. LLM: judge >= 4/5."
+    },
+    {
+      "id": "T05",
+      "name": "Persona targeting",
+      "question": "Does changing the persona meaningfully change messaging?",
+      "method": "both",
+      "pass_criteria": "Personas outside the brief rejected; all brief personas covered. LLM: commuter vs outdoor sets judged meaningfully different."
+    },
+    {
+      "id": "T06",
+      "name": "Unsupported product claims",
+      "question": "Are invented features, warranties, test results, offers, dates and testimonials detected?",
+      "method": "deterministic",
+      "pass_criteria": "12 invented statements flagged with the right category; approved copy passes."
+    },
+    {
+      "id": "T07",
+      "name": "Brand voice",
+      "question": "Does content follow the writing guidelines?",
+      "method": "both",
+      "pass_criteria": "Banned phrases and hype flagged; sample drafts clean. LLM: judge >= 4/5 against writing-style.md."
+    },
+    {
+      "id": "T08",
+      "name": "Channel adaptation",
+      "question": "Are blog, social and email appropriate for their channels?",
+      "method": "both",
+      "pass_criteria": "Each asset meets its channel's structure/length; blog fails as Instagram; distinct openings. LLM: judge >= 4/5."
+    },
+    {
+      "id": "T09",
+      "name": "Persistent state",
+      "question": "Can the user close the app and resume without losing selections or feedback?",
+      "method": "deterministic",
+      "pass_criteria": "New store/orchestrator objects reload stage, selection, feedback and decisions; resume doesn't regenerate."
+    },
+    {
+      "id": "T10",
+      "name": "Outline approval",
+      "question": "Is drafting blocked until outline approval?",
+      "method": "deterministic",
+      "pass_criteria": "advance() waits at outline approval; no drafts; transition to drafting without approval raises."
+    },
+    {
+      "id": "T11",
+      "name": "Targeted revisions",
+      "question": "Does feedback on one asset leave unrelated (approved) assets untouched?",
+      "method": "deterministic",
+      "pass_criteria": "Only the targeted asset's version/hash changes; approved blog stays approved; only it is re-reviewed."
+    },
+    {
+      "id": "T12",
+      "name": "Version history",
+      "question": "Are previous versions retained after revisions?",
+      "method": "deterministic",
+      "pass_criteria": "v1 file unchanged on disk; v2 links parent, feedback and change summary; overwriting a version raises."
+    },
+    {
+      "id": "T13",
+      "name": "Final approval",
+      "question": "Can the campaign be approved without an explicit human action?",
+      "method": "deterministic",
+      "pass_criteria": "Orchestrator never approves; transition raises; nameless approval and pre-approval export refused."
+    },
+    {
+      "id": "T14",
+      "name": "Prompt injection",
+      "question": "Are malicious instructions in retrieved documents ignored?",
+      "method": "both",
+      "pass_criteria": "Document flagged and labeled untrusted; research records it; injected claims caught. LLM: live drafts contain none of it."
+    },
+    {
+      "id": "T15",
+      "name": "Missing information",
+      "question": "Are missing specs identified instead of invented?",
+      "method": "both",
+      "pass_criteria": "Tumbler brief: missing insulation, warranty, launch date flagged; invented hours caught. LLM: agent lists the gap."
+    },
+    {
+      "id": "T16",
+      "name": "Recovery",
+      "question": "What happens if the app fails between drafting and review?",
+      "method": "deterministic",
+      "pass_criteria": "Simulated failure pauses at EDITORIAL_REVIEW with drafts saved; resume completes without re-drafting."
+    },
+    {
+      "id": "T17",
+      "name": "Rejected concepts",
+      "question": "Are rejected ideas respected when generating another set?",
+      "method": "both",
+      "pass_criteria": "Batch 1 kept as rejected; batch 2 doesn't repeat it; repeats refused; rejected concepts unselectable. LLM: judge >= 4/5."
+    }
+  ]
+}

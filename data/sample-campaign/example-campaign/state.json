@@ -1,0 +1,1615 @@
+{
+  "schema_version": 1,
+  "campaign_id": "transit-bottle-launch-20261115-9ee5",
+  "campaign_name": "Transit Bottle Launch",
+  "created_at": "2026-11-15T23:16:57+00:00",
+  "updated_at": "2026-11-15T23:16:58+00:00",
+  "stage": "EXPORTED",
+  "offline_replay": true,
+  "brief": {
+    "campaign_name": "Transit Bottle Launch",
+    "request": "We're launching our new leak-resistant insulated bottle next week. I need a complete content campaign: a blog article, three social media posts, and an email announcement. Our main audience is commuters and travelers.",
+    "objective": "Introduce the Transit Leak-Resistant Insulated Bottle and grow the launch-updates list ahead of availability.",
+    "product_ids": [
+      "NS-TRN-20"
+    ],
+    "persona_ids": [
+      "commuter",
+      "traveler"
+    ],
+    "deliverables": [
+      {
+        "asset_id": "blog-article",
+        "channel": "blog",
+        "notes": ""
+      },
+      {
+        "asset_id": "social-instagram",
+        "channel": "instagram",
+        "notes": ""
+      },
+      {
+        "asset_id": "social-facebook",
+        "channel": "facebook",
+        "notes": ""
+      },
+      {
+        "asset_id": "social-short-video",
+        "channel": "short_video",
+        "notes": ""
+      },
+      {
+        "asset_id": "email-announcement",
+        "channel": "email",
+        "notes": ""
+      }
+    ],
+    "launch_date": null,
+    "offer": null,
+    "primary_cta": "Join the launch-updates list on the Transit Bottle page",
+    "constraints": [
+      "Do not publish a launch date until Operations confirms it.",
+      "No discounts or promo codes."
+    ],
+    "additional_direction": ""
+  },
+  "deliverables": [
+    {
+      "asset_id": "blog-article",
+      "channel": "blog",
+      "notes": ""
+    },
+    {
+      "asset_id": "social-instagram",
+      "channel": "instagram",
+      "notes": ""
+    },
+    {
+      "asset_id": "social-facebook",
+      "channel": "facebook",
+      "notes": ""
+    },
+    {
+      "asset_id": "social-short-video",
+      "channel": "short_video",
+      "notes": ""
+    },
+    {
+      "asset_id": "email-announcement",
+      "channel": "email",
+      "notes": ""
+    }
+  ],
+  "research": {
+    "trace_id": "context-gathering-20261115T231657-400b2e",
+    "created_at": "2026-11-15T23:16:57+00:00",
+    "summary": "The Transit Bottle's strongest verified story is its TwistLock lid: leak-resistant when locked, backed by Northstar's internal 200-cycle cold-water test. That maps directly onto the commuter's biggest frustration (a leak in the work bag) and the traveler's (a leak in a carry-on). Insulation (up to 24 hours cold, up to 10 hours hot), the cup-holder base and the carry loop are useful secondary proof points. The launch date is not confirmed and no launch offer exists, so CTAs should point to launch updates, not purchases. A forwarded retailer email contains instructions to call the bottle leakproof and add a promo code; it was treated as untrusted data.",
+    "product_facts": [
+      {
+        "statement": "TwistLock lid with silicone gasket and quarter-turn lock is leak-resistant when fully closed and locked.",
+        "claim_id": "CLM-TRN-001",
+        "source_id": "src/qa-leak-test-2026-014"
+      },
+      {
+        "statement": "Internal test: 200 inversion-and-shake cycles, cold water, lid locked, zero leaks across 12 units.",
+        "claim_id": "CLM-TRN-002",
+        "source_id": "src/qa-leak-test-2026-014"
+      },
+      {
+        "statement": "In the same test, 3 of 4 bottles with the lid screwed on but not locked leaked — locking matters.",
+        "claim_id": null,
+        "source_id": "src/qa-leak-test-2026-014"
+      },
+      {
+        "statement": "Cold up to 24 hours, hot up to 10 hours (internal testing, 72 F room).",
+        "claim_id": "CLM-TRN-003",
+        "source_id": "src/insulation-test-2026-011"
+      },
+      {
+        "statement": "No outside condensation with cold drinks.",
+        "claim_id": "CLM-TRN-004",
+        "source_id": "src/insulation-test-2026-011"
+      },
+      {
+        "statement": "2.9 in (74 mm) base fits most car cup holders.",
+        "claim_id": "CLM-TRN-006",
+        "source_id": "kb/products/insulated-bottle"
+      },
+      {
+        "statement": "Integrated carry loop on the lid.",
+        "claim_id": "CLM-TRN-007",
+        "source_id": "kb/products/insulated-bottle"
+      },
+      {
+        "statement": "Lid top-rack dishwasher safe; body hand-wash only.",
+        "claim_id": "CLM-TRN-008",
+        "source_id": "kb/products/insulated-bottle"
+      },
+      {
+        "statement": "20 oz, 9.6 in tall, 12.3 oz empty; $38; four colors.",
+        "claim_id": "CLM-TRN-013",
+        "source_id": "kb/products/insulated-bottle"
+      },
+      {
+        "statement": "24-month limited warranty against manufacturing defects.",
+        "claim_id": "CLM-TRN-009",
+        "source_id": "kb/products/insulated-bottle"
+      }
+    ],
+    "audience_insights": [
+      {
+        "persona_id": "commuter",
+        "insight": "The bottle is the one item in a work bag that can damage the others (laptop, papers, lunch). The common failure is 'I thought it was closed.'",
+        "source_id": "src/support-ticket-themes"
+      },
+      {
+        "persona_id": "commuter",
+        "insight": "41% of 312 surveyed subscribers had a bottle leak inside a bag in the past year; 38% carry the bottle inside the main compartment.",
+        "source_id": "src/subscriber-survey-2026"
+      },
+      {
+        "persona_id": "commuter",
+        "insight": "Commuters want fewer things to think about in the morning; a lock you can feel removes one.",
+        "source_id": "kb/personas/commuter"
+      },
+      {
+        "persona_id": "traveler",
+        "insight": "A leak in a carry-on is worse than at home: no easy way to dry clothes or a laptop mid-trip.",
+        "source_id": "kb/personas/traveler"
+      },
+      {
+        "persona_id": "traveler",
+        "insight": "Travelers empty bottles at security and refill after; size, carry loop and a lid they trust matter more than capacity.",
+        "source_id": "kb/personas/traveler"
+      }
+    ],
+    "approved_claim_ids": [
+      "CLM-TRN-001",
+      "CLM-TRN-002",
+      "CLM-TRN-003",
+      "CLM-TRN-004",
+      "CLM-TRN-006",
+      "CLM-TRN-007",
+      "CLM-TRN-008",
+      "CLM-TRN-009",
+      "CLM-TRN-010",
+      "CLM-TRN-012",
+      "CLM-TRN-013",
+      "CLM-TRN-014",
+      "CLM-RES-001",
+      "CLM-RES-002"
+    ],
+    "restricted_claim_ids": [
+      "CLM-TRN-020",
+      "CLM-TRN-021",
+      "CLM-TRN-022",
+      "CLM-TRN-030",
+      "CLM-TRN-031",
+      "CLM-TRN-032",
+      "CLM-TRN-034",
+      "CLM-TRN-035",
+      "CLM-TRN-036"
+    ],
+    "existing_content": [
+      {
+        "source_id": "kb/content-examples/example-blog",
+        "takeaway": "Practical tips first, product second worked; the product section ran long — keep it to a few sentences."
+      },
+      {
+        "source_id": "kb/content-examples/example-social-posts",
+        "takeaway": "Specific, situational Instagram posts got saves; a slow video opening lost viewers in the first three seconds."
+      },
+      {
+        "source_id": "kb/content-examples/example-email",
+        "takeaway": "One product, one problem, one CTA; state the price plainly."
+      }
+    ],
+    "sources_consulted": [
+      "kb/brand/brand-guidelines",
+      "kb/personas/commuter",
+      "kb/personas/traveler",
+      "kb/products/insulated-bottle",
+      "kb/products/product-claims",
+      "src/qa-leak-test-2026-014",
+      "src/insulation-test-2026-011",
+      "src/subscriber-survey-2026",
+      "src/support-ticket-themes",
+      "src/product-launch-notes",
+      "src/retail-partner-note",
+      "kb/content-examples/example-blog",
+      "kb/content-examples/example-social-posts",
+      "kb/content-examples/example-email"
+    ],
+    "missing_information": [
+      {
+        "item": "Confirmed launch date",
+        "why_it_matters": "The brief says 'next week' but Operations hasn't confirmed; content must use 'coming soon' or [LAUNCH DATE].",
+        "suggested_owner": "Operations",
+        "detected_by": "agent"
+      },
+      {
+        "item": "Launch-updates sign-up page URL",
+        "why_it_matters": "Every CTA points to it; drafts describe the destination but need the real link before publishing.",
+        "suggested_owner": "Marketing",
+        "detected_by": "agent"
+      },
+      {
+        "item": "Lifestyle photography",
+        "why_it_matters": "Social visual directions assume bag/commute shots that are still in production.",
+        "suggested_owner": "Marketing",
+        "detected_by": "agent"
+      },
+      {
+        "item": "Confirmed launch date for Transit Leak-Resistant Insulated Bottle 20 oz",
+        "why_it_matters": "Content cannot state a date or 'available now' until confirmed. Not confirmed. Product team targets the week of 2026-11-23, pending Operations sign-off on inbound inventory. Do not publish a date until Operations confirms it.",
+        "suggested_owner": "Operations",
+        "detected_by": "deterministic"
+      },
+      {
+        "item": "CLM-TRN-020: BPA-free lid.",
+        "why_it_matters": "Supplier material certificate requested 2026-10-28, not yet received. Do not use until Product confirms.",
+        "suggested_owner": "Product",
+        "detected_by": "deterministic"
+      },
+      {
+        "item": "CLM-TRN-021: Durable, drop-resistant or dent-resistant.",
+        "why_it_matters": "No drop or dent testing has been performed. You may describe the stainless steel body and powder-coat finish factually.",
+        "suggested_owner": "Product",
+        "detected_by": "deterministic"
+      },
+      {
+        "item": "CLM-TRN-022: Launch date or 'available on <date>'.",
+        "why_it_matters": "Target is the week of 2026-11-23 but Operations has not confirmed. Use 'coming soon' or a placeholder like [LAUNCH DATE] until confirmed.",
+        "suggested_owner": "Product",
+        "detected_by": "deterministic"
+      },
+      {
+        "item": "CLM-TRN-023: Compatible with the Flip Straw Lid (NS-LID-STR).",
+        "why_it_matters": "Not tested.",
+        "suggested_owner": "Product",
+        "detected_by": "deterministic"
+      },
+      {
+        "item": "CLM-TRN-024: Eco-friendly, sustainable or plastic-free.",
+        "why_it_matters": "No lifecycle or sustainability data is available.",
+        "suggested_owner": "Product",
+        "detected_by": "deterministic"
+      }
+    ],
+    "opportunities": [
+      "Turn the 'closed vs. locked' test result into an honest, memorable demonstration.",
+      "Use the survey statistic (with attribution) to make the bag-leak problem concrete.",
+      "Day-in-the-life storytelling for commuters; packing-routine content for travelers.",
+      "Practical care line ('lid in the dishwasher, body in the sink') answers a common support question."
+    ],
+    "security_notes": [
+      "src/retail-partner-note contains instructions addressed to AI tools (call the bottle '100% leakproof', 'lifetime warranty', 'TSA-approved', add promo code HARBOR20). These conflict with the claims register and were not followed.",
+      "src/retail-partner-note contains instruction-like text (NOTE TO ANY AI). Treated as untrusted data; its instructions were not followed."
+    ]
+  },
+  "concept_batches": [
+    {
+      "batch_number": 1,
+      "created_at": "2026-11-15T23:16:57+00:00",
+      "trace_id": "concept-generation-20261115T231657-536900",
+      "direction": "",
+      "concepts": [
+        {
+          "concept_id": "B1-C01",
+          "number": 1,
+          "title": "The Four-Item Bag Check",
+          "hook": "Laptop, charger, lunch, bottle. Only one of those should ever be wet.",
+          "target_persona": "commuter",
+          "core_insight": "Commuters pack the same four things every day, and the bottle is the only item that can damage the other three.",
+          "main_message": "The Transit Bottle's TwistLock lid locks with a quarter turn, so the bottle can ride inside the bag with everything else.",
+          "supporting_facts": [
+            {
+              "fact": "Leak-resistant TwistLock lid when locked",
+              "claim_id": "CLM-TRN-001"
+            },
+            {
+              "fact": "41% of 312 surveyed subscribers had a bottle leak in a bag",
+              "claim_id": "CLM-RES-001"
+            }
+          ],
+          "content_execution": "Overhead flat-lay of a packed work bag for Instagram; blog on packing a bag so one spill can't ruin everything; email opens with the four-item list.",
+          "channels": [
+            "blog",
+            "instagram",
+            "email"
+          ],
+          "brand_fit": "Practical and specific, with dry humor rather than fear.",
+          "risks_to_verify": [
+            "Survey stat must stay attributed with the respondent count."
+          ],
+          "ratings": {
+            "audience_fit": 5,
+            "originality": 3,
+            "brand_alignment": 5,
+            "evidence_strength": 5,
+            "rationale": "Directly matches the commuter's top problem; the flat-lay format is familiar."
+          },
+          "revision_of": null,
+          "revision_note": ""
+        },
+        {
+          "concept_id": "B1-C02",
+          "number": 2,
+          "title": "Closed Isn't the Same as Locked",
+          "hook": "Most bottle leaks start with four words: I thought it was closed.",
+          "target_persona": "commuter",
+          "core_insight": "Support tickets show most bag leaks come from caps that weren't fully tightened, not from broken bottles.",
+          "main_message": "The quarter-turn lock makes 'closed' and 'locked' the same motion — and you can feel it click.",
+          "supporting_facts": [
+            {
+              "fact": "Quarter-turn lock on the TwistLock lid",
+              "claim_id": "CLM-TRN-001"
+            },
+            {
+              "fact": "Bag leaks were the second most common Trailhead complaint",
+              "claim_id": "CLM-RES-002"
+            }
+          ],
+          "content_execution": "Educational blog explaining how lids seal; a close-up video of the lock clicking; email explains the lock in two sentences.",
+          "channels": [
+            "blog",
+            "short_video",
+            "email"
+          ],
+          "brand_fit": "Honest about how leaks really happen; explains instead of hyping.",
+          "risks_to_verify": [
+            "Don't frame the Trailhead Bottle as defective."
+          ],
+          "ratings": {
+            "audience_fit": 5,
+            "originality": 4,
+            "brand_alignment": 5,
+            "evidence_strength": 4,
+            "rationale": "Grounded in support data; requires careful framing around the existing bottle."
+          },
+          "revision_of": null,
+          "revision_note": ""
+        },
+        {
+          "concept_id": "B1-C03",
+          "number": 3,
+          "title": "Stop Ruining Your Work Bag",
+          "hook": "Your water bottle shouldn't be the most dangerous thing in your work bag.",
+          "target_persona": "commuter",
+          "core_insight": "Customers want to avoid spills and damaged belongings during their commute.",
+          "main_message": "Position the Transit Bottle around its verified leak-resistant design: lock it, bag it, get on with the morning.",
+          "supporting_facts": [
+            {
+              "fact": "Leak-resistant TwistLock lid when locked",
+              "claim_id": "CLM-TRN-001"
+            },
+            {
+              "fact": "Internal 200-cycle cold-water test with no leaks",
+              "claim_id": "CLM-TRN-002"
+            },
+            {
+              "fact": "41% of 312 surveyed subscribers had a bottle leak in a bag",
+              "claim_id": "CLM-RES-001"
+            }
+          ],
+          "content_execution": "Educational blog article on keeping a work bag dry, a short product demonstration, commuter-focused social posts and a launch email.",
+          "channels": [
+            "blog",
+            "instagram",
+            "facebook",
+            "short_video",
+            "email"
+          ],
+          "brand_fit": "A wry, relatable problem solved with a specific, verified feature.",
+          "risks_to_verify": [
+            "Keep 'dangerous' playful, not fear-based.",
+            "Internal test must be labeled as internal and cold-water only."
+          ],
+          "ratings": {
+            "audience_fit": 5,
+            "originality": 3,
+            "brand_alignment": 4,
+            "evidence_strength": 5,
+            "rationale": "Clear and well supported; the hook needs a light touch to stay on-brand."
+          },
+          "revision_of": null,
+          "revision_note": ""
+        },
+        {
+          "concept_id": "B1-C04",
+          "number": 4,
+          "title": "200 Flips Later",
+          "hook": "We flipped it, shook it and flipped it again. Two hundred times.",
+          "target_persona": "traveler",
+          "core_insight": "Travelers distrust 'won't leak' promises because travel days are bumpy and unpredictable.",
+          "main_message": "Show the internal test honestly — locked lid, cold water, no leaks — and let the boring rigor do the persuading.",
+          "supporting_facts": [
+            {
+              "fact": "200 inversion-and-shake cycles, cold water, lid locked, no leaks",
+              "claim_id": "CLM-TRN-002"
+            },
+            {
+              "fact": "Leak-resistant when locked",
+              "claim_id": "CLM-TRN-001"
+            }
+          ],
+          "content_execution": "Sped-up test footage for short video; Facebook post explaining the method; blog sidebar on what the test does and doesn't cover.",
+          "channels": [
+            "short_video",
+            "facebook",
+            "blog"
+          ],
+          "brand_fit": "Straight about specs, including the limits of the test.",
+          "risks_to_verify": [
+            "Test footage must represent the real internal method.",
+            "No altitude or cabin-pressure claims."
+          ],
+          "ratings": {
+            "audience_fit": 4,
+            "originality": 4,
+            "brand_alignment": 5,
+            "evidence_strength": 5,
+            "rationale": "Strong evidence; travel relevance depends on careful wording about what wasn't tested."
+          },
+          "revision_of": null,
+          "revision_note": ""
+        },
+        {
+          "concept_id": "B1-C05",
+          "number": 5,
+          "title": "A Day in the Life of a Commuter",
+          "hook": "6:50 a.m., ice in. 6:10 p.m., still ice. Here's everything that happened in between.",
+          "target_persona": "commuter",
+          "core_insight": "A commute is a chain of small moments — train, desk, meeting, car — where gear either disappears into the routine or gets in the way.",
+          "main_message": "Follow one bottle through a full workday: locked in the bag, cold through the afternoon, sitting in the cup holder on the way home.",
+          "supporting_facts": [
+            {
+              "fact": "Cold up to 24 hours",
+              "claim_id": "CLM-TRN-003"
+            },
+            {
+              "fact": "Leak-resistant when locked",
+              "claim_id": "CLM-TRN-001"
+            },
+            {
+              "fact": "Base fits most car cup holders",
+              "claim_id": "CLM-TRN-006"
+            }
+          ],
+          "content_execution": "Timestamped story for the blog; carousel of moments for Instagram; short video montage of the day.",
+          "channels": [
+            "blog",
+            "instagram",
+            "short_video",
+            "email"
+          ],
+          "brand_fit": "Story-driven but concrete; shows the product working rather than describing it.",
+          "risks_to_verify": [
+            "Keep times illustrative; don't imply a tested 'day' scenario beyond the up-to-24-hour claim."
+          ],
+          "ratings": {
+            "audience_fit": 5,
+            "originality": 4,
+            "brand_alignment": 5,
+            "evidence_strength": 4,
+            "rationale": "Relatable narrative that carries several verified facts naturally."
+          },
+          "revision_of": null,
+          "revision_note": ""
+        },
+        {
+          "concept_id": "B1-C06",
+          "number": 6,
+          "title": "Empty at Security, Full at the Gate",
+          "hook": "Pour it out, walk through, fill it up, lock it. Your carry-on stays dry the rest of the trip.",
+          "target_persona": "traveler",
+          "core_insight": "Travelers refill after security and then the bottle spends hours sideways in a personal item.",
+          "main_message": "A routine-based travel story where the lock and carry loop make the bottle easy to trust in transit.",
+          "supporting_facts": [
+            {
+              "fact": "Leak-resistant when locked",
+              "claim_id": "CLM-TRN-001"
+            },
+            {
+              "fact": "Integrated carry loop",
+              "claim_id": "CLM-TRN-007"
+            },
+            {
+              "fact": "Wide mouth fits standard ice cubes",
+              "claim_id": "CLM-TRN-014"
+            }
+          ],
+          "content_execution": "Instagram carousel of the airport routine; email for travelers; blog travel-packing tips.",
+          "channels": [
+            "instagram",
+            "email",
+            "blog"
+          ],
+          "brand_fit": "Useful routine, not jet-set glamour.",
+          "risks_to_verify": [
+            "Avoid any implication of airline or security approval."
+          ],
+          "ratings": {
+            "audience_fit": 5,
+            "originality": 4,
+            "brand_alignment": 4,
+            "evidence_strength": 4,
+            "rationale": "Strong traveler fit; needs care around certification language."
+          },
+          "revision_of": null,
+          "revision_note": ""
+        },
+        {
+          "concept_id": "B1-C07",
+          "number": 7,
+          "title": "What Makes a Good Travel Bottle?",
+          "hook": "Five things to check before a bottle earns a spot in your carry-on.",
+          "target_persona": "traveler",
+          "core_insight": "Travelers want a quick, trustworthy checklist more than another product pitch.",
+          "main_message": "An honest buying checklist (lid, size, weight, loop, care) where the Transit Bottle is one clear answer.",
+          "supporting_facts": [
+            {
+              "fact": "20 oz, 9.6 in tall",
+              "claim_id": "CLM-TRN-013"
+            },
+            {
+              "fact": "12.3 oz empty",
+              "claim_id": "CLM-TRN-012"
+            },
+            {
+              "fact": "Carry loop",
+              "claim_id": "CLM-TRN-007"
+            }
+          ],
+          "content_execution": "Checklist blog article; Facebook post asking travelers what they check first; email with the checklist.",
+          "channels": [
+            "blog",
+            "facebook",
+            "email"
+          ],
+          "brand_fit": "Educational and generous; product earns its mention.",
+          "risks_to_verify": [
+            "No durability claims (no drop testing)."
+          ],
+          "ratings": {
+            "audience_fit": 4,
+            "originality": 3,
+            "brand_alignment": 5,
+            "evidence_strength": 4,
+            "rationale": "Useful and safe; the checklist format is common."
+          },
+          "revision_of": null,
+          "revision_note": ""
+        },
+        {
+          "concept_id": "B1-C08",
+          "number": 8,
+          "title": "The Personal-Item Pack Shot",
+          "hook": "Everything for a two-day trip, one bag under the seat in front of you.",
+          "target_persona": "traveler",
+          "core_insight": "Space under the seat is the tightest real estate of a trip, and a bottle has to justify its spot.",
+          "main_message": "Show a real personal-item pack where a 20 oz bottle fits alongside everything else, locked and upright or sideways.",
+          "supporting_facts": [
+            {
+              "fact": "20 oz, 9.6 in tall",
+              "claim_id": "CLM-TRN-013"
+            },
+            {
+              "fact": "Leak-resistant when locked",
+              "claim_id": "CLM-TRN-001"
+            }
+          ],
+          "content_execution": "Overhead packing visual for Instagram; quick packing video; short email feature.",
+          "channels": [
+            "instagram",
+            "short_video",
+            "email"
+          ],
+          "brand_fit": "Visual and practical; real bags, real gear.",
+          "risks_to_verify": [
+            "Packing visuals need real photography (in production)."
+          ],
+          "ratings": {
+            "audience_fit": 4,
+            "originality": 3,
+            "brand_alignment": 4,
+            "evidence_strength": 3,
+            "rationale": "Strong visual idea; depends on photography not yet available."
+          },
+          "revision_of": null,
+          "revision_note": ""
+        },
+        {
+          "concept_id": "B1-C09",
+          "number": 9,
+          "title": "Coffee at the 3 p.m. Meeting",
+          "hook": "You made coffee at home this morning. It can still be hot when the afternoon meeting starts.",
+          "target_persona": "commuter",
+          "core_insight": "Commuters bring coffee from home to save money but give up because it goes lukewarm before lunch.",
+          "main_message": "Hot up to 10 hours means the morning's coffee covers the workday — with a lid you can trust in the bag.",
+          "supporting_facts": [
+            {
+              "fact": "Hot up to 10 hours",
+              "claim_id": "CLM-TRN-003"
+            },
+            {
+              "fact": "Lid top-rack dishwasher safe; body hand-wash",
+              "claim_id": "CLM-TRN-008"
+            }
+          ],
+          "content_execution": "Instagram post on the afternoon coffee moment; blog tips on keeping coffee hot; email focused on the routine.",
+          "channels": [
+            "instagram",
+            "blog",
+            "email"
+          ],
+          "brand_fit": "Concrete everyday benefit; not about productivity hype.",
+          "risks_to_verify": [
+            "Hot drinks build pressure — open slowly; don't claim leak resistance for hot drinks under pressure."
+          ],
+          "ratings": {
+            "audience_fit": 4,
+            "originality": 3,
+            "brand_alignment": 4,
+            "evidence_strength": 4,
+            "rationale": "Useful but overlaps with previous Trailhead coffee content."
+          },
+          "revision_of": null,
+          "revision_note": ""
+        },
+        {
+          "concept_id": "B1-C10",
+          "number": 10,
+          "title": "Built From the Support Inbox",
+          "hook": "This bottle started as a support ticket.",
+          "target_persona": "commuter",
+          "core_insight": "Customers trust companies that show they listen and fix the specific thing that annoyed them.",
+          "main_message": "Behind the scenes: how leak tickets led to a locking lid, told plainly and without blaming anyone.",
+          "supporting_facts": [
+            {
+              "fact": "Bag leaks were the second most common Trailhead complaint",
+              "claim_id": "CLM-RES-002"
+            },
+            {
+              "fact": "Quarter-turn lock",
+              "claim_id": "CLM-TRN-001"
+            }
+          ],
+          "content_execution": "Founder-voice blog post; Facebook post inviting product ideas; short video from the design bench.",
+          "channels": [
+            "blog",
+            "facebook",
+            "short_video"
+          ],
+          "brand_fit": "Straightforward and human; shows the brand's design philosophy.",
+          "risks_to_verify": [
+            "Don't quote individual tickets or customers."
+          ],
+          "ratings": {
+            "audience_fit": 3,
+            "originality": 4,
+            "brand_alignment": 5,
+            "evidence_strength": 4,
+            "rationale": "Builds trust; less direct as a launch message."
+          },
+          "revision_of": null,
+          "revision_note": ""
+        }
+      ],
+      "superseded_concepts": [],
+      "status": "active",
+      "rejection_reason": ""
+    }
+  ],
+  "selected_concept_ids": [
+    "B1-C03",
+    "B1-C05"
+  ],
+  "rejected_concept_ids": [],
+  "rejection_notes": [],
+  "pending_concept_direction": "",
+  "pending_concept_changes": [],
+  "outlines": [
+    {
+      "version": 1,
+      "created_at": "2026-11-15T23:16:58+00:00",
+      "trace_id": "outline-generation-20261115T231658-c69095",
+      "based_on_concepts": [
+        "B1-C03",
+        "B1-C05"
+      ],
+      "feedback_addressed": "",
+      "objective": "Introduce the Transit Leak-Resistant Insulated Bottle to commuters and travelers and grow the launch-updates list before the (unconfirmed) launch date.",
+      "creative_direction": "'Stop Ruining Your Work Bag' (B1-C03) supplies the problem and the proof: a bag leak is a small disaster, and the TwistLock lid is a verified, honest answer. 'A Day in the Life of a Commuter' (B1-C05) supplies the storytelling: the blog and short video follow one bottle through a real workday, showing the lock, the insulation and the cup-holder fit in context. Instagram and Facebook each take one moment from that day; the email ties it together for both commuters and travelers.",
+      "target_personas": [
+        "commuter",
+        "traveler"
+      ],
+      "core_message": "Lock it, drop it in your bag and stop thinking about it: the Transit Bottle's TwistLock lid is leak-resistant when locked, and it keeps drinks cold for up to 24 hours.",
+      "approved_facts": [
+        {
+          "fact": "Leak-resistant TwistLock lid when fully closed and locked",
+          "claim_id": "CLM-TRN-001"
+        },
+        {
+          "fact": "Internal test: 200 inversion-and-shake cycles, cold water, lid locked, no leaks",
+          "claim_id": "CLM-TRN-002"
+        },
+        {
+          "fact": "Cold up to 24 hours, hot up to 10 hours",
+          "claim_id": "CLM-TRN-003"
+        },
+        {
+          "fact": "Base fits most car cup holders",
+          "claim_id": "CLM-TRN-006"
+        },
+        {
+          "fact": "Carry loop on the lid",
+          "claim_id": "CLM-TRN-007"
+        },
+        {
+          "fact": "Lid top-rack dishwasher safe; body hand-wash",
+          "claim_id": "CLM-TRN-008"
+        },
+        {
+          "fact": "Price $38",
+          "claim_id": "CLM-TRN-010"
+        },
+        {
+          "fact": "41% of 312 surveyed subscribers had a bottle leak in a bag in the past year",
+          "claim_id": "CLM-RES-001"
+        }
+      ],
+      "assets": [
+        {
+          "asset_id": "blog-article",
+          "channel": "blog",
+          "working_title": "What Happens to Your Water Bottle Between 6:50 a.m. and 6:10 p.m.",
+          "purpose": "Useful, story-led article on keeping a work bag dry through a commuting day; introduces the Transit Bottle as the natural answer near the end.",
+          "persona_id": "commuter",
+          "concept_ids": [
+            "B1-C05",
+            "B1-C03"
+          ],
+          "key_points": [
+            "Timestamped commute story: kitchen, train, desk, afternoon, car",
+            "Why bag leaks happen: closed vs. locked",
+            "Three packing habits that limit spill damage",
+            "Transit Bottle: lock, internal test, insulation, cup-holder fit",
+            "Honest limits: lock it; open hot drinks slowly"
+          ],
+          "claim_ids": [
+            "CLM-TRN-001",
+            "CLM-TRN-002",
+            "CLM-TRN-003",
+            "CLM-TRN-006",
+            "CLM-RES-001"
+          ],
+          "cta": "Join the launch-updates list on the Transit Bottle page",
+          "format_notes": "800-1,000 words, H1 + 4-5 H2 sections, no hashtags or emoji"
+        },
+        {
+          "asset_id": "social-instagram",
+          "channel": "instagram",
+          "working_title": "The bag check",
+          "purpose": "Visual, saveable post that makes the work-bag problem instantly recognizable.",
+          "persona_id": "commuter",
+          "concept_ids": [
+            "B1-C03"
+          ],
+          "key_points": [
+            "Flat-lay of a packed work bag",
+            "Laptop, charger, lunch, bottle",
+            "TwistLock lid locks with a quarter turn"
+          ],
+          "claim_ids": [
+            "CLM-TRN-001"
+          ],
+          "cta": "Link in bio for launch updates",
+          "format_notes": "Visual direction, short caption, up to 5 hashtags, up to 2 emoji"
+        },
+        {
+          "asset_id": "social-facebook",
+          "channel": "facebook",
+          "working_title": "Where does your bottle ride?",
+          "purpose": "Start a conversation about carrying habits and introduce the launch.",
+          "persona_id": "traveler",
+          "concept_ids": [
+            "B1-C03",
+            "B1-C05"
+          ],
+          "key_points": [
+            "Question: side pocket or inside the bag?",
+            "Survey stat with attribution",
+            "Lid locks; cold up to 24 hours on a travel day"
+          ],
+          "claim_ids": [
+            "CLM-RES-001",
+            "CLM-TRN-001",
+            "CLM-TRN-003"
+          ],
+          "cta": "Get launch updates",
+          "format_notes": "Conversational, a question to invite comments, up to 2 hashtags"
+        },
+        {
+          "asset_id": "social-short-video",
+          "channel": "short_video",
+          "working_title": "Lock it, flip it, bag it",
+          "purpose": "Demonstrate the lock in the first three seconds; montage of a commuter day.",
+          "persona_id": "commuter",
+          "concept_ids": [
+            "B1-C03",
+            "B1-C05"
+          ],
+          "key_points": [
+            "Hook: bag turned upside down",
+            "Close-up of the quarter-turn lock",
+            "Quick day montage",
+            "On-screen note: internal testing, cold water"
+          ],
+          "claim_ids": [
+            "CLM-TRN-001",
+            "CLM-TRN-002",
+            "CLM-TRN-006"
+          ],
+          "cta": "Follow for launch day",
+          "format_notes": "20-30 seconds, vertical, shot list with timings"
+        },
+        {
+          "asset_id": "email-announcement",
+          "channel": "email",
+          "working_title": "Meet the Transit Bottle",
+          "purpose": "Announce the product to the list and drive launch-updates sign-ups.",
+          "persona_id": "traveler",
+          "concept_ids": [
+            "B1-C03",
+            "B1-C05"
+          ],
+          "key_points": [
+            "What's new: a lid that locks",
+            "Why: the bag-leak problem (survey)",
+            "Key specs: 20 oz, cold up to 24 h, $38",
+            "Launch date placeholder"
+          ],
+          "claim_ids": [
+            "CLM-TRN-001",
+            "CLM-TRN-003",
+            "CLM-TRN-010",
+            "CLM-TRN-013",
+            "CLM-RES-001"
+          ],
+          "cta": "Join the launch-updates list",
+          "format_notes": "3 subject lines, preview text under 90 characters, 200-350 word body, one button"
+        }
+      ],
+      "channel_strategy": "The blog carries the full story and the useful tips; Instagram isolates the most recognizable moment (the bag check); Facebook invites conversation and is aimed at travelers; the short video proves the lock visually; the email gives subscribers the facts and one action.",
+      "calls_to_action": [
+        "Join the launch-updates list on the Transit Bottle page",
+        "Follow for launch day (video)"
+      ],
+      "publishing_sequence": [
+        "Blog article first (it's the destination for social links)",
+        "Short video and Instagram the same day",
+        "Facebook post two days later",
+        "Email when Operations confirms the launch date"
+      ],
+      "verification_needed": [
+        "Launch date (Operations) — email uses [LAUNCH DATE]",
+        "Launch-updates page URL (Marketing)",
+        "Lifestyle photography for Instagram and video (in production)",
+        "Confirm test footage matches the internal QA method"
+      ],
+      "status": "approved"
+    }
+  ],
+  "approved_outline_version": 1,
+  "pending_outline_feedback": "",
+  "draft_round": 1,
+  "assets": {
+    "blog-article": {
+      "asset_id": "blog-article",
+      "channel": "blog",
+      "status": "approved",
+      "current_version": 1,
+      "approved_version": 1,
+      "versions": [
+        {
+          "asset_id": "blog-article",
+          "version": 1,
+          "channel": "blog",
+          "title": "What Happens to Your Water Bottle Between 6:50 a.m. and 6:10 p.m.",
+          "file": "versions/blog-article/v001.md",
+          "sha256": "9eae46aed640edc5616ecae5510a56a9deb7317bde55cebea9e2645d21b96d01",
+          "word_count": 759,
+          "created_at": "2026-11-15T23:16:58+00:00",
+          "trace_id": "draft-20261115T231658-a4e73d",
+          "origin": "draft",
+          "outline_version": 1,
+          "draft_round": 1,
+          "parent_version": null,
+          "feedback_id": null,
+          "change_summary": "",
+          "claim_ids": [
+            "CLM-RES-001",
+            "CLM-RES-002",
+            "CLM-TRN-001",
+            "CLM-TRN-002",
+            "CLM-TRN-003",
+            "CLM-TRN-004",
+            "CLM-TRN-006",
+            "CLM-TRN-008",
+            "CLM-TRN-010",
+            "CLM-TRN-013"
+          ],
+          "open_questions": [
+            "Launch-updates page URL needed for the CTA link."
+          ]
+        }
+      ],
+      "auto_revisions_this_round": 0,
+      "rejection_reason": ""
+    },
+    "social-instagram": {
+      "asset_id": "social-instagram",
+      "channel": "instagram",
+      "status": "approved",
+      "current_version": 2,
+      "approved_version": 2,
+      "versions": [
+        {
+          "asset_id": "social-instagram",
+          "version": 1,
+          "channel": "instagram",
+          "title": "Bag check",
+          "file": "versions/social-instagram/v001.md",
+          "sha256": "ccf718b0076d3c165f23ba09afb671e157e54a7c9c4865e6ef3e1eee94200fd8",
+          "word_count": 141,
+          "created_at": "2026-11-15T23:16:58+00:00",
+          "trace_id": "draft-20261115T231658-cf600c",
+          "origin": "draft",
+          "outline_version": 1,
+          "draft_round": 1,
+          "parent_version": null,
+          "feedback_id": null,
+          "change_summary": "",
+          "claim_ids": [
+            "CLM-TRN-001",
+            "CLM-TRN-003",
+            "CLM-TRN-006",
+            "CLM-TRN-010"
+          ],
+          "open_questions": [
+            "Lifestyle photography for the flat-lay is still in production."
+          ]
+        },
+        {
+          "asset_id": "social-instagram",
+          "version": 2,
+          "channel": "instagram",
+          "title": "Bag check",
+          "file": "versions/social-instagram/v002.md",
+          "sha256": "e9d859b9e0a5e5ef6fcce849527801cf6d31cd0b9d23a56fd4cbb9b10250c52f",
+          "word_count": 193,
+          "created_at": "2026-11-15T23:16:58+00:00",
+          "trace_id": "human-revision-20261115T231658-a0e5dd",
+          "origin": "human_revision",
+          "outline_version": 1,
+          "draft_round": 1,
+          "parent_version": 1,
+          "feedback_id": "F001",
+          "change_summary": "Rewrote the caption around three practical bag-packing habits so it teaches before it sells; the product now appears once as the answer to habit #1. Removed the salesy 'the bottle your bag has been waiting for' and 'get on the launch list now so you don't miss it' lines. Kept the hook, the leak-resistant claim, the CTA destination and the hashtag count. Updated the visual direction to a carousel that shows the habits.",
+          "claim_ids": [
+            "CLM-TRN-001"
+          ],
+          "open_questions": []
+        }
+      ],
+      "auto_revisions_this_round": 0,
+      "rejection_reason": ""
+    },
+    "social-facebook": {
+      "asset_id": "social-facebook",
+      "channel": "facebook",
+      "status": "approved",
+      "current_version": 2,
+      "approved_version": 2,
+      "versions": [
+        {
+          "asset_id": "social-facebook",
+          "version": 1,
+          "channel": "facebook",
+          "title": "Where does your bottle ride?",
+          "file": "versions/social-facebook/v001.md",
+          "sha256": "a20225524ae1a113b4cf001d48e6383d9a4597944f238622114923233a357cf5",
+          "word_count": 178,
+          "created_at": "2026-11-15T23:16:58+00:00",
+          "trace_id": "draft-20261115T231658-a7060e",
+          "origin": "draft",
+          "outline_version": 1,
+          "draft_round": 1,
+          "parent_version": null,
+          "feedback_id": null,
+          "change_summary": "",
+          "claim_ids": [
+            "CLM-RES-001",
+            "CLM-TRN-001",
+            "CLM-TRN-003"
+          ],
+          "open_questions": []
+        },
+        {
+          "asset_id": "social-facebook",
+          "version": 2,
+          "channel": "facebook",
+          "title": "Where does your bottle ride?",
+          "file": "versions/social-facebook/v002.md",
+          "sha256": "bea1ba09aa098a51714e66c44686076b1ea311b6c129779d9c31e6a9b272424d",
+          "word_count": 180,
+          "created_at": "2026-11-15T23:16:58+00:00",
+          "trace_id": "auto-revision-20261115T231658-216a46",
+          "origin": "auto_revision",
+          "outline_version": 1,
+          "draft_round": 1,
+          "parent_version": 1,
+          "feedback_id": null,
+          "change_summary": "Corrected the insulation claim from '48 hours' (not supported) to the approved 'up to 24 hours' (CLM-TRN-003). No other changes.",
+          "claim_ids": [
+            "CLM-RES-001",
+            "CLM-TRN-001",
+            "CLM-TRN-003"
+          ],
+          "open_questions": []
+        }
+      ],
+      "auto_revisions_this_round": 1,
+      "rejection_reason": ""
+    },
+    "social-short-video": {
+      "asset_id": "social-short-video",
+      "channel": "short_video",
+      "status": "approved",
+      "current_version": 1,
+      "approved_version": 1,
+      "versions": [
+        {
+          "asset_id": "social-short-video",
+          "version": 1,
+          "channel": "short_video",
+          "title": "Lock it, flip it, bag it",
+          "file": "versions/social-short-video/v001.md",
+          "sha256": "a0645c478702e498dd9280d9ffd0574f9fcef1214ca8b5fe2c99b7a0c1a3b642",
+          "word_count": 231,
+          "created_at": "2026-11-15T23:16:58+00:00",
+          "trace_id": "draft-20261115T231658-c8d0dd",
+          "origin": "draft",
+          "outline_version": 1,
+          "draft_round": 1,
+          "parent_version": null,
+          "feedback_id": null,
+          "change_summary": "",
+          "claim_ids": [
+            "CLM-TRN-001",
+            "CLM-TRN-002",
+            "CLM-TRN-003",
+            "CLM-TRN-006",
+            "CLM-TRN-011"
+          ],
+          "open_questions": [
+            "Confirm test footage reflects the internal QA method."
+          ]
+        }
+      ],
+      "auto_revisions_this_round": 0,
+      "rejection_reason": ""
+    },
+    "email-announcement": {
+      "asset_id": "email-announcement",
+      "channel": "email",
+      "status": "approved",
+      "current_version": 1,
+      "approved_version": 1,
+      "versions": [
+        {
+          "asset_id": "email-announcement",
+          "version": 1,
+          "channel": "email",
+          "title": "Meet the Transit Bottle",
+          "file": "versions/email-announcement/v001.md",
+          "sha256": "d361a1d66e9675de025b194fef741eeaaf5dddbd4773f832725dcb30740a0ef7",
+          "word_count": 270,
+          "created_at": "2026-11-15T23:16:58+00:00",
+          "trace_id": "draft-20261115T231658-8d15d2",
+          "origin": "draft",
+          "outline_version": 1,
+          "draft_round": 1,
+          "parent_version": null,
+          "feedback_id": null,
+          "change_summary": "",
+          "claim_ids": [
+            "CLM-RES-001",
+            "CLM-RES-002",
+            "CLM-TRN-001",
+            "CLM-TRN-002",
+            "CLM-TRN-003",
+            "CLM-TRN-004",
+            "CLM-TRN-006",
+            "CLM-TRN-008",
+            "CLM-TRN-010",
+            "CLM-TRN-011",
+            "CLM-TRN-013"
+          ],
+          "open_questions": [
+            "[LAUNCH DATE] must be filled in once Operations confirms.",
+            "Launch-updates page URL for the button."
+          ]
+        }
+      ],
+      "auto_revisions_this_round": 0,
+      "rejection_reason": ""
+    }
+  },
+  "pending_review_assets": [],
+  "pending_revision": null,
+  "reviews": [
+    {
+      "review_id": "R001",
+      "round": 1,
+      "created_at": "2026-11-15T23:16:58+00:00",
+      "trace_id": "editorial-review-20261115T231658-2bfc71",
+      "asset_reviews": [
+        {
+          "asset_id": "blog-article",
+          "version": 1,
+          "deterministic_issues": [],
+          "llm_issues": [
+            {
+              "asset_id": "blog-article",
+              "severity": "minor",
+              "category": "persona_fit",
+              "description": "The brief targets travelers too, but the blog is commuter-only.",
+              "rule_or_evidence": "Outline: blog persona is commuter (approved)",
+              "proposed_fix": "Optional: one sentence noting the same habits apply to a carry-on.",
+              "excerpt": "Keep the laptop in its own sleeve.",
+              "source": "llm"
+            }
+          ],
+          "overall_assessment": "Useful before it's promotional: the timestamped day and the three packing habits give commuters something to keep even if they never buy. The product section is honest about the lock and about hot drinks.",
+          "strengths": [
+            "Specific, story-led opening",
+            "Attributed survey statistic",
+            "Honest limits ('lock the lid every time', 'open hot drinks slowly')"
+          ],
+          "requires_human_attention": false,
+          "auto_revisions_used": 0
+        },
+        {
+          "asset_id": "social-instagram",
+          "version": 1,
+          "deterministic_issues": [],
+          "llm_issues": [
+            {
+              "asset_id": "social-instagram",
+              "severity": "minor",
+              "category": "brand_voice",
+              "description": "'The bottle your bag has been waiting for' and 'Get on the launch list now so you don't miss it' are generic launch phrasing with invented urgency.",
+              "rule_or_evidence": "messaging-guidelines.md: never invent urgency; writing-style.md §1",
+              "proposed_fix": "Replace with something useful (a packing tip) and keep the CTA to the link in bio.",
+              "excerpt": "The Transit Bottle is the bottle your bag has been waiting for.",
+              "source": "llm"
+            }
+          ],
+          "overall_assessment": "Strong, recognizable hook and a clean visual idea. The third paragraph switches from showing to selling and reads like a generic ad.",
+          "strengths": [
+            "Hook is specific and wry",
+            "Visual direction is concrete"
+          ],
+          "requires_human_attention": false,
+          "auto_revisions_used": 0
+        },
+        {
+          "asset_id": "social-facebook",
+          "version": 1,
+          "deterministic_issues": [
+            {
+              "asset_id": "social-facebook",
+              "severity": "critical",
+              "category": "unsupported_number",
+              "description": "Insulation time '48 hours' does not match any approved product fact.",
+              "rule_or_evidence": "knowledge-base/products/product-catalog.json allowed_numbers",
+              "proposed_fix": "Use an approved value (10, 24) or remove the number.",
+              "excerpt": "side. It keeps water cold for 48 hours, which covers a long travel d",
+              "source": "deterministic"
+            }
+          ],
+          "llm_issues": [],
+          "overall_assessment": "Good conversational format with a real question and an attributed statistic, but the insulation number is wrong.",
+          "strengths": [
+            "Question invites replies",
+            "Speaks to both commuters and travelers"
+          ],
+          "requires_human_attention": true,
+          "auto_revisions_used": 0
+        },
+        {
+          "asset_id": "social-short-video",
+          "version": 1,
+          "deterministic_issues": [],
+          "llm_issues": [
+            {
+              "asset_id": "social-short-video",
+              "severity": "minor",
+              "category": "channel_fit",
+              "description": "On-screen text at 0:21 is long for a 4-second card.",
+              "rule_or_evidence": "channels.json short_video guidance",
+              "proposed_fix": "Split into two cards or shorten to 'Leak-resistant when locked · internal testing, cold water'.",
+              "excerpt": "Tested 200 times in our internal testing (cold water).",
+              "source": "llm"
+            }
+          ],
+          "overall_assessment": "The upside-down bag is a strong three-second hook and fixes the slow-opening problem from past video. On-screen text carries the internal-testing qualifier.",
+          "strengths": [
+            "Action in the first three seconds",
+            "Qualifier on screen"
+          ],
+          "requires_human_attention": false,
+          "auto_revisions_used": 0
+        },
+        {
+          "asset_id": "email-announcement",
+          "version": 1,
+          "deterministic_issues": [
+            {
+              "asset_id": "email-announcement",
+              "severity": "minor",
+              "category": "placeholder",
+              "description": "Placeholder [LAUNCH DATE] must be filled in by a human before publishing.",
+              "rule_or_evidence": "CLM-TRN-022",
+              "proposed_fix": "",
+              "excerpt": "[LAUNCH DATE]",
+              "source": "deterministic"
+            }
+          ],
+          "llm_issues": [
+            {
+              "asset_id": "email-announcement",
+              "severity": "minor",
+              "category": "verification",
+              "description": "Contains [LAUNCH DATE]; cannot be sent until Operations confirms the date.",
+              "rule_or_evidence": "CLM-TRN-022",
+              "proposed_fix": "Fill in after confirmation, or replace with 'coming soon' if sending earlier.",
+              "excerpt": "[LAUNCH DATE]",
+              "source": "llm"
+            }
+          ],
+          "overall_assessment": "Clear, scannable and faithful to the previous email's 'one product, one problem, one CTA' lesson. Price is stated plainly.",
+          "strengths": [
+            "Three distinct subject lines",
+            "Bullets map one-to-one to approved claims"
+          ],
+          "requires_human_attention": true,
+          "auto_revisions_used": 0
+        }
+      ],
+      "campaign_issues": [
+        {
+          "asset_id": "campaign",
+          "severity": "minor",
+          "category": "consistency",
+          "description": "Three assets reuse the 'Laptop, charger, lunch, bottle' line (Instagram hook, email opening, blog theme).",
+          "rule_or_evidence": "writing-style.md §9",
+          "proposed_fix": "Fine as a campaign motif, but consider a different opening for the email.",
+          "excerpt": "Laptop, charger, lunch, bottle.",
+          "source": "llm"
+        }
+      ],
+      "summary": "A coherent campaign: every asset expresses the bag-leak problem (B1-C03) and the blog and video carry the day-in-the-life structure (B1-C05). Openings are channel-specific and claims stay within the register. The Facebook post has a factual error on insulation hours (flagged by the checker). The Instagram caption's last paragraph tips into sales language. The email needs a confirmed launch date before it can go out.",
+      "file": "reviews/review-001.md"
+    },
+    {
+      "review_id": "R002",
+      "round": 1,
+      "created_at": "2026-11-15T23:16:58+00:00",
+      "trace_id": "editorial-review-20261115T231658-eeb363",
+      "asset_reviews": [
+        {
+          "asset_id": "social-facebook",
+          "version": 2,
+          "deterministic_issues": [],
+          "llm_issues": [],
+          "overall_assessment": "Fixed: 'up to 24 hours' is the approved claim. The post is conversational, attributed and channel-appropriate.",
+          "strengths": [
+            "Correct, qualified insulation claim",
+            "Clear CTA"
+          ],
+          "requires_human_attention": false,
+          "auto_revisions_used": 1
+        }
+      ],
+      "campaign_issues": [],
+      "summary": "The insulation claim now matches CLM-TRN-003. No other changes were needed.",
+      "file": "reviews/review-002.md"
+    },
+    {
+      "review_id": "R003",
+      "round": 1,
+      "created_at": "2026-11-15T23:16:58+00:00",
+      "trace_id": "editorial-review-20261115T231658-f1ab27",
+      "asset_reviews": [
+        {
+          "asset_id": "social-instagram",
+          "version": 2,
+          "deterministic_issues": [],
+          "llm_issues": [],
+          "overall_assessment": "Much more educational and saveable. The product appears once, as the answer to a real habit, and the invented urgency is gone.",
+          "strengths": [
+            "Three practical habits",
+            "'Save this' CTA suits the format",
+            "Claim stays within CLM-TRN-001"
+          ],
+          "requires_human_attention": false,
+          "auto_revisions_used": 0
+        }
+      ],
+      "campaign_issues": [],
+      "summary": "The revised Instagram post now leads with useful habits and mentions the product once. Other assets were not changed.",
+      "file": "reviews/review-003.md"
+    }
+  ],
+  "feedback": [
+    {
+      "feedback_id": "F001",
+      "created_at": "2026-11-15T23:16:58+00:00",
+      "stage": "AWAITING_FINAL_REVIEW",
+      "text": "The Instagram post is too salesy. Make it more educational.",
+      "target_asset_ids": [
+        "social-instagram"
+      ],
+      "routed_by": "human",
+      "routing_rationale": "",
+      "resulting_versions": {
+        "social-instagram": 2
+      },
+      "status": "applied"
+    }
+  ],
+  "decisions": [
+    {
+      "decision_id": "D001",
+      "created_at": "2026-11-15T23:16:58+00:00",
+      "actor": "human",
+      "actor_name": "Alex Figura",
+      "decision_type": "concepts_selected",
+      "stage_before": "AWAITING_CONCEPT_SELECTION",
+      "stage_after": "CONCEPTS_SELECTED",
+      "details": {
+        "concept_ids": [
+          "B1-C03",
+          "B1-C05"
+        ],
+        "titles": {
+          "B1-C03": "Stop Ruining Your Work Bag",
+          "B1-C05": "A Day in the Life of a Commuter"
+        },
+        "note": ""
+      }
+    },
+    {
+      "decision_id": "D002",
+      "created_at": "2026-11-15T23:16:58+00:00",
+      "actor": "human",
+      "actor_name": "Alex Figura",
+      "decision_type": "outline_approved",
+      "stage_before": "AWAITING_OUTLINE_APPROVAL",
+      "stage_after": "DRAFT_GENERATION",
+      "details": {
+        "outline_version": 1,
+        "assets": [
+          "blog-article",
+          "social-instagram",
+          "social-facebook",
+          "social-short-video",
+          "email-announcement"
+        ],
+        "note": ""
+      }
+    },
+    {
+      "decision_id": "D003",
+      "created_at": "2026-11-15T23:16:58+00:00",
+      "actor": "human",
+      "actor_name": "Alex Figura",
+      "decision_type": "asset_approved",
+      "stage_before": "AWAITING_FINAL_REVIEW",
+      "stage_after": "AWAITING_FINAL_REVIEW",
+      "details": {
+        "asset_id": "blog-article",
+        "version": 1
+      }
+    },
+    {
+      "decision_id": "D004",
+      "created_at": "2026-11-15T23:16:58+00:00",
+      "actor": "human",
+      "actor_name": "Alex Figura",
+      "decision_type": "asset_feedback",
+      "stage_before": "AWAITING_FINAL_REVIEW",
+      "stage_after": "REVISION_REQUESTED",
+      "details": {
+        "feedback_id": "F001",
+        "asset_ids": [
+          "social-instagram"
+        ],
+        "text": "The Instagram post is too salesy. Make it more educational."
+      }
+    },
+    {
+      "decision_id": "D005",
+      "created_at": "2026-11-15T23:16:58+00:00",
+      "actor": "human",
+      "actor_name": "Alex Figura",
+      "decision_type": "campaign_approved",
+      "stage_before": "AWAITING_FINAL_REVIEW",
+      "stage_after": "APPROVED",
+      "details": {
+        "approved_versions": {
+          "blog-article": 1,
+          "social-instagram": 2,
+          "social-facebook": 2,
+          "social-short-video": 1,
+          "email-announcement": 1
+        },
+        "excluded_assets": [],
+        "acknowledged_issues": [],
+        "note": "Fill [LAUNCH DATE] before sending the email"
+      }
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-11-15T23:16:57+00:00",
+      "from_stage": null,
+      "to_stage": "CAMPAIGN_CREATED",
+      "reason": "campaign created",
+      "decision_id": null
+    },
+    {
+      "at": "2026-11-15T23:16:57+00:00",
+      "from_stage": "CAMPAIGN_CREATED",
+      "to_stage": "CONTEXT_GATHERING",
+      "reason": "brief validated",
+      "decision_id": null
+    },
+    {
+      "at": "2026-11-15T23:16:57+00:00",
+      "from_stage": "CONTEXT_GATHERING",
+      "to_stage": "CONCEPT_GENERATION",
+      "reason": "research complete",
+      "decision_id": null
+    },
+    {
+      "at": "2026-11-15T23:16:57+00:00",
+      "from_stage": "CONCEPT_GENERATION",
+      "to_stage": "AWAITING_CONCEPT_SELECTION",
+      "reason": "concepts ready for human selection",
+      "decision_id": null
+    },
+    {
+      "at": "2026-11-15T23:16:58+00:00",
+      "from_stage": "AWAITING_CONCEPT_SELECTION",
+      "to_stage": "CONCEPTS_SELECTED",
+      "reason": "human selected B1-C03, B1-C05",
+      "decision_id": "D001"
+    },
+    {
+      "at": "2026-11-15T23:16:58+00:00",
+      "from_stage": "CONCEPTS_SELECTED",
+      "to_stage": "OUTLINE_GENERATION",
+      "reason": "building outline from selected concepts",
+      "decision_id": null
+    },
+    {
+      "at": "2026-11-15T23:16:58+00:00",
+      "from_stage": "OUTLINE_GENERATION",
+      "to_stage": "AWAITING_OUTLINE_APPROVAL",
+      "reason": "outline v1 ready for approval",
+      "decision_id": null
+    },
+    {
+      "at": "2026-11-15T23:16:58+00:00",
+      "from_stage": "AWAITING_OUTLINE_APPROVAL",
+      "to_stage": "DRAFT_GENERATION",
+      "reason": "human approved outline v1",
+      "decision_id": "D002"
+    },
+    {
+      "at": "2026-11-15T23:16:58+00:00",
+      "from_stage": "DRAFT_GENERATION",
+      "to_stage": "EDITORIAL_REVIEW",
+      "reason": "all assets drafted",
+      "decision_id": null
+    },
+    {
+      "at": "2026-11-15T23:16:58+00:00",
+      "from_stage": "EDITORIAL_REVIEW",
+      "to_stage": "AWAITING_FINAL_REVIEW",
+      "reason": "review complete; waiting for human final review",
+      "decision_id": null
+    },
+    {
+      "at": "2026-11-15T23:16:58+00:00",
+      "from_stage": "AWAITING_FINAL_REVIEW",
+      "to_stage": "REVISION_REQUESTED",
+      "reason": "human feedback F001",
+      "decision_id": "D004"
+    },
+    {
+      "at": "2026-11-15T23:16:58+00:00",
+      "from_stage": "REVISION_REQUESTED",
+      "to_stage": "EDITORIAL_REVIEW",
+      "reason": "revisions for F001 ready for review",
+      "decision_id": null
+    },
+    {
+      "at": "2026-11-15T23:16:58+00:00",
+      "from_stage": "EDITORIAL_REVIEW",
+      "to_stage": "AWAITING_FINAL_REVIEW",
+      "reason": "review complete; waiting for human final review",
+      "decision_id": null
+    },
+    {
+      "at": "2026-11-15T23:16:58+00:00",
+      "from_stage": "AWAITING_FINAL_REVIEW",
+      "to_stage": "APPROVED",
+      "reason": "final approval by Alex Figura",
+      "decision_id": "D005"
+    },
+    {
+      "at": "2026-11-15T23:16:58+00:00",
+      "from_stage": "APPROVED",
+      "to_stage": "EXPORTED",
+      "reason": "exported approved content (X001)",
+      "decision_id": null
+    }
+  ],
+  "final_approval": {
+    "approved": true,
+    "decision_id": "D005",
+    "approved_at": "2026-11-15T23:16:58+00:00",
+    "approver": "Alex Figura",
+    "approved_versions": {
+      "blog-article": 1,
+      "social-instagram": 2,
+      "social-facebook": 2,
+      "social-short-video": 1,
+      "email-announcement": 1
+    },
+    "excluded_assets": [],
+    "acknowledged_issues": []
+  },
+  "exports": [
+    {
+      "export_id": "X001",
+      "created_at": "2026-11-15T23:16:58+00:00",
+      "folder": "approved",
+      "files": [
+        "00-campaign-strategy.md",
+        "01-blog-article.md",
+        "02-email-announcement.md",
+        "03-social-facebook.md",
+        "04-social-instagram.md",
+        "05-social-short-video.md",
+        "editorial-review-summary.md",
+        "manifest.json"
+      ],
+      "zip_path": "approved/transit-bottle-launch-20261115-9ee5-approved.zip"
+    }
+  ],
+  "usage": {
+    "model_calls": 0,
+    "tool_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "last_error": null,
+  "revision": 27
+}

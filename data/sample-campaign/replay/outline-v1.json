@@ -1,0 +1,29 @@
+{
+  "_comment": "Offline replay recording. Built for the documented walkthrough selection: concepts 3 and 5 of batch 1 (B1-C03, B1-C05).",
+  "objective": "Introduce the Transit Leak-Resistant Insulated Bottle to commuters and travelers and grow the launch-updates list before the (unconfirmed) launch date.",
+  "creative_direction": "'Stop Ruining Your Work Bag' (B1-C03) supplies the problem and the proof: a bag leak is a small disaster, and the TwistLock lid is a verified, honest answer. 'A Day in the Life of a Commuter' (B1-C05) supplies the storytelling: the blog and short video follow one bottle through a real workday, showing the lock, the insulation and the cup-holder fit in context. Instagram and Facebook each take one moment from that day; the email ties it together for both commuters and travelers.",
+  "target_personas": ["commuter", "traveler"],
+  "core_message": "Lock it, drop it in your bag and stop thinking about it: the Transit Bottle's TwistLock lid is leak-resistant when locked, and it keeps drinks cold for up to 24 hours.",
+  "approved_facts": [
+    {"fact": "Leak-resistant TwistLock lid when fully closed and locked", "claim_id": "CLM-TRN-001"},
+    {"fact": "Internal test: 200 inversion-and-shake cycles, cold water, lid locked, no leaks", "claim_id": "CLM-TRN-002"},
+    {"fact": "Cold up to 24 hours, hot up to 10 hours", "claim_id": "CLM-TRN-003"},
+    {"fact": "Base fits most car cup holders", "claim_id": "CLM-TRN-006"},
+    {"fact": "Carry loop on the lid", "claim_id": "CLM-TRN-007"},
+    {"fact": "Lid top-rack dishwasher safe; body hand-wash", "claim_id": "CLM-TRN-008"},
+    {"fact": "Price $38", "claim_id": "CLM-TRN-010"},
+    {"fact": "41% of 312 surveyed subscribers had a bottle leak in a bag in the past year", "claim_id": "CLM-RES-001"}
+  ],
+  "assets": [
+    {"asset_id": "blog-article", "channel": "blog", "working_title": "What Happens to Your Water Bottle Between 6:50 a.m. and 6:10 p.m.", "purpose": "Useful, story-led article on keeping a work bag dry through a commuting day; introduces the Transit Bottle as the natural answer near the end.", "persona_id": "commuter", "concept_ids": ["B1-C05", "B1-C03"], "key_points": ["Timestamped commute story: kitchen, train, desk, afternoon, car", "Why bag leaks happen: closed vs. locked", "Three packing habits that limit spill damage", "Transit Bottle: lock, internal test, insulation, cup-holder fit", "Honest limits: lock it; open hot drinks slowly"], "claim_ids": ["CLM-TRN-001", "CLM-TRN-002", "CLM-TRN-003", "CLM-TRN-006", "CLM-RES-001"], "cta": "Join the launch-updates list on the Transit Bottle page", "format_notes": "800-1,000 words, H1 + 4-5 H2 sections, no hashtags or emoji"},
+    {"asset_id": "social-instagram", "channel": "instagram", "working_title": "The bag check", "purpose": "Visual, saveable post that makes the work-bag problem instantly recognizable.", "persona_id": "commuter", "concept_ids": ["B1-C03"], "key_points": ["Flat-lay of a packed work bag", "Laptop, charger, lunch, bottle", "TwistLock lid locks with a quarter turn"], "claim_ids": ["CLM-TRN-001"], "cta": "Link in bio for launch updates", "format_notes": "Visual direction, short caption, up to 5 hashtags, up to 2 emoji"},
+    {"asset_id": "social-facebook", "channel": "facebook", "working_title": "Where does your bottle ride?", "purpose": "Start a conversation about carrying habits and introduce the launch.", "persona_id": "traveler", "concept_ids": ["B1-C03", "B1-C05"], "key_points": ["Question: side pocket or inside the bag?", "Survey stat with attribution", "Lid locks; cold up to 24 hours on a travel day"], "claim_ids": ["CLM-RES-001", "CLM-TRN-001", "CLM-TRN-003"], "cta": "Get launch updates", "format_notes": "Conversational, a question to invite comments, up to 2 hashtags"},
+    {"asset_id": "social-short-video", "channel": "short_video", "working_title": "Lock it, flip it, bag it", "purpose": "Demonstrate the lock in the first three seconds; montage of a commuter day.", "persona_id": "commuter", "concept_ids": ["B1-C03", "B1-C05"], "key_points": ["Hook: bag turned upside down", "Close-up of the quarter-turn lock", "Quick day montage", "On-screen note: internal testing, cold water"], "claim_ids": ["CLM-TRN-001", "CLM-TRN-002", "CLM-TRN-006"], "cta": "Follow for launch day", "format_notes": "20-30 seconds, vertical, shot list with timings"},
+    {"asset_id": "email-announcement", "channel": "email", "working_title": "Meet the Transit Bottle", "purpose": "Announce the product to the list and drive launch-updates sign-ups.", "persona_id": "traveler", "concept_ids": ["B1-C03", "B1-C05"], "key_points": ["What's new: a lid that locks", "Why: the bag-leak problem (survey)", "Key specs: 20 oz, cold up to 24 h, $38", "Launch date placeholder"], "claim_ids": ["CLM-TRN-001", "CLM-TRN-003", "CLM-TRN-010", "CLM-TRN-013", "CLM-RES-001"], "cta": "Join the launch-updates list", "format_notes": "3 subject lines, preview text under 90 characters, 200-350 word body, one button"}
+  ],
+  "channel_strategy": "The blog carries the full story and the useful tips; Instagram isolates the most recognizable moment (the bag check); Facebook invites conversation and is aimed at travelers; the short video proves the lock visually; the email gives subscribers the facts and one action.",
+  "calls_to_action": ["Join the launch-updates list on the Transit Bottle page", "Follow for launch day (video)"],
+  "publishing_sequence": ["Blog article first (it's the destination for social links)", "Short video and Instagram the same day", "Facebook post two days later", "Email when Operations confirms the launch date"],
+  "verification_needed": ["Launch date (Operations) — email uses [LAUNCH DATE]", "Launch-updates page URL (Marketing)", "Lifestyle photography for Instagram and video (in production)", "Confirm test footage matches the internal QA method"],
+  "feedback_addressed": ""
+}

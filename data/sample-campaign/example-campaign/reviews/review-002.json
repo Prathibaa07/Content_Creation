@@ -1,0 +1,24 @@
+{
+  "review_id": "R002",
+  "round": 1,
+  "created_at": "2026-11-15T23:16:58+00:00",
+  "trace_id": "editorial-review-20261115T231658-eeb363",
+  "asset_reviews": [
+    {
+      "asset_id": "social-facebook",
+      "version": 2,
+      "deterministic_issues": [],
+      "llm_issues": [],
+      "overall_assessment": "Fixed: 'up to 24 hours' is the approved claim. The post is conversational, attributed and channel-appropriate.",
+      "strengths": [
+        "Correct, qualified insulation claim",
+        "Clear CTA"
+      ],
+      "requires_human_attention": false,
+      "auto_revisions_used": 1
+    }
+  ],
+  "campaign_issues": [],
+  "summary": "The insulation claim now matches CLM-TRN-003. No other changes were needed.",
+  "file": "reviews/review-002.md"
+}

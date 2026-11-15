@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "notes": "Channel requirements used by outlining, drafting and the deterministic checker. To add a channel, add an entry here (and optionally an example in content-examples/). Word counts are counted over the whole asset Markdown. Required sections are Markdown '## ' headings that must appear (case-insensitive prefix match).",
+  "channels": {
+    "blog": {
+      "label": "Blog article",
+      "asset_type": "blog",
+      "word_range": [700, 1200],
+      "required_sections": [],
+      "min_h2_sections": 3,
+      "requires_h1": true,
+      "max_hashtags": 0,
+      "max_emoji": 0,
+      "max_exclamations": 1,
+      "guidance": "Educational and useful first. H1 title, at least three H2 sections, concrete examples, product appears in context. End with a clear but low-pressure CTA. No hashtags or emoji.",
+      "example_document": "kb/content-examples/example-blog"
+    },
+    "instagram": {
+      "label": "Instagram post",
+      "asset_type": "social",
+      "word_range": [60, 260],
+      "required_sections": ["Visual direction", "Caption", "Hashtags"],
+      "min_h2_sections": 0,
+      "requires_h1": false,
+      "max_hashtags": 5,
+      "max_emoji": 2,
+      "max_exclamations": 1,
+      "max_caption_chars": 2200,
+      "guidance": "Image or carousel direction first (what we see), then a short, visual caption with one idea, then up to five hashtags. Not a shortened blog intro.",
+      "example_document": "kb/content-examples/example-social-posts"
+    },
+    "facebook": {
+      "label": "Facebook post",
+      "asset_type": "social",
+      "word_range": [60, 280],
+      "required_sections": ["Post", "Visual direction"],
+      "min_h2_sections": 0,
+      "requires_h1": false,
+      "max_hashtags": 2,
+      "max_emoji": 2,
+      "max_exclamations": 1,
+      "guidance": "Conversational, slightly longer than Instagram, invites a reply (a question or a poll) or gives one clear next step. Up to two hashtags.",
+      "example_document": "kb/content-examples/example-social-posts"
+    },
+    "short_video": {
+      "label": "Short-form video script",
+      "asset_type": "social",
+      "word_range": [90, 330],
+      "required_sections": ["Hook", "Shot list", "On-screen text", "Voiceover", "Caption"],
+      "min_h2_sections": 0,
+      "requires_h1": false,
+      "max_hashtags": 5,
+      "max_emoji": 2,
+      "max_exclamations": 1,
+      "max_duration_seconds": 45,
+      "guidance": "15-45 second vertical video for Reels/TikTok/Shorts. Hook in the first 3 seconds. Show, don't tell: a shot list with timings, on-screen text, optional voiceover, and a short caption.",
+      "example_document": "kb/content-examples/example-social-posts"
+    },
+    "linkedin": {
+      "label": "LinkedIn post",
+      "asset_type": "social",
+      "word_range": [80, 280],
+      "required_sections": ["Post"],
+      "min_h2_sections": 0,
+      "requires_h1": false,
+      "max_hashtags": 3,
+      "max_emoji": 0,
+      "max_exclamations": 1,
+      "guidance": "Plain and professional but human. Good for behind-the-scenes product decisions (why we built a locking lid). No hashtag stuffing.",
+      "example_document": "kb/content-examples/example-social-posts"
+    },
+    "email": {
+      "label": "Email announcement",
+      "asset_type": "email",
+      "word_range": [180, 520],
+      "required_sections": ["Subject line options", "Preview text", "Body", "CTA"],
+      "min_h2_sections": 0,
+      "requires_h1": false,
+      "min_subject_lines": 3,
+      "max_preview_chars": 90,
+      "max_hashtags": 0,
+      "max_emoji": 0,
+      "max_exclamations": 1,
+      "guidance": "Three subject-line options (no emoji), preview text up to 90 characters, a scannable body that says exactly what's new, and one primary CTA (button label + destination description).",
+      "example_document": "kb/content-examples/example-email"
+    }
+  }
+}

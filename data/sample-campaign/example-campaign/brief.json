@@ -1,0 +1,47 @@
+{
+  "campaign_name": "Transit Bottle Launch",
+  "request": "We're launching our new leak-resistant insulated bottle next week. I need a complete content campaign: a blog article, three social media posts, and an email announcement. Our main audience is commuters and travelers.",
+  "objective": "Introduce the Transit Leak-Resistant Insulated Bottle and grow the launch-updates list ahead of availability.",
+  "product_ids": [
+    "NS-TRN-20"
+  ],
+  "persona_ids": [
+    "commuter",
+    "traveler"
+  ],
+  "deliverables": [
+    {
+      "asset_id": "blog-article",
+      "channel": "blog",
+      "notes": ""
+    },
+    {
+      "asset_id": "social-instagram",
+      "channel": "instagram",
+      "notes": ""
+    },
+    {
+      "asset_id": "social-facebook",
+      "channel": "facebook",
+      "notes": ""
+    },
+    {
+      "asset_id": "social-short-video",
+      "channel": "short_video",
+      "notes": ""
+    },
+    {
+      "asset_id": "email-announcement",
+      "channel": "email",
+      "notes": ""
+    }
+  ],
+  "launch_date": null,
+  "offer": null,
+  "primary_cta": "Join the launch-updates list on the Transit Bottle page",
+  "constraints": [
+    "Do not publish a launch date until Operations confirms it.",
+    "No discounts or promo codes."
+  ],
+  "additional_direction": ""
+}

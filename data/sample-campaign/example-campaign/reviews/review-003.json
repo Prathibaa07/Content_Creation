@@ -1,0 +1,25 @@
+{
+  "review_id": "R003",
+  "round": 1,
+  "created_at": "2026-11-15T23:16:58+00:00",
+  "trace_id": "editorial-review-20261115T231658-f1ab27",
+  "asset_reviews": [
+    {
+      "asset_id": "social-instagram",
+      "version": 2,
+      "deterministic_issues": [],
+      "llm_issues": [],
+      "overall_assessment": "Much more educational and saveable. The product appears once, as the answer to a real habit, and the invented urgency is gone.",
+      "strengths": [
+        "Three practical habits",
+        "'Save this' CTA suits the format",
+        "Claim stays within CLM-TRN-001"
+      ],
+      "requires_human_attention": false,
+      "auto_revisions_used": 0
+    }
+  ],
+  "campaign_issues": [],
+  "summary": "The revised Instagram post now leads with useful habits and mentions the product once. Other assets were not changed.",
+  "file": "reviews/review-003.md"
+}

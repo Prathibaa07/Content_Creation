@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "notes": "Machine-readable rules used by the deterministic editorial checker (src/content_campaign_agent/content/reviewing.py). Regexes are case-insensitive Python regular expressions. Keep human explanations in writing-style.md and brand-guidelines.md.",
+  "banned_phrases": [
+    {
+      "phrase": "in today's fast-paced world",
+      "reason": "Generic opener that says nothing."
+    },
+    {
+      "phrase": "in a world where",
+      "reason": "Formulaic opener."
+    },
+    {
+      "phrase": "game-changer",
+      "reason": "Buzzword."
+    },
+    {
+      "phrase": "game changer",
+      "reason": "Buzzword."
+    },
+    {
+      "phrase": "revolutionary",
+      "reason": "Exaggeration; not our voice."
+    },
+    {
+      "phrase": "elevate your",
+      "reason": "Buzzword."
+    },
+    {
+      "phrase": "unleash",
+      "reason": "Buzzword."
+    },
+    {
+      "phrase": "look no further",
+      "reason": "Formulaic transition."
+    },
+    {
+      "phrase": "say goodbye to",
+      "reason": "Formulaic before/after construction."
+    },
+    {
+      "phrase": "must-have",
+      "reason": "Empty hype."
+    },
+    {
+      "phrase": "ultimate",
+      "reason": "Superlative hype."
+    },
+    {
+      "phrase": "seamless",
+      "reason": "Buzzword."
+    },
+    {
+      "phrase": "cutting-edge",
+      "reason": "Buzzword."
+    },
+    {
+      "phrase": "next level",
+      "reason": "Buzzword."
+    },
+    {
+      "phrase": "hydration game",
+      "reason": "Not how our customers talk."
+    },
+    {
+      "phrase": "hydration solution",
+      "reason": "Jargon; say 'bottle'."
+    },
+    {
+      "phrase": "we're thrilled",
+      "reason": "Self-focused launch cliche."
+    },
+    {
+      "phrase": "we are thrilled",
+      "reason": "Self-focused launch cliche."
+    },
+    {
+      "phrase": "best-in-class",
+      "reason": "Unsupported superlative."
+    },
+    {
+      "phrase": "world-class",
+      "reason": "Unsupported superlative."
+    },
+    {
+      "phrase": "let's dive in",
+      "reason": "Formulaic transition."
+    },
+    {
+      "phrase": "delve",
+      "reason": "Formulaic, AI-sounding phrasing."
+    },
+    {
+      "phrase": "but that's not all",
+      "reason": "Formulaic transition."
+    },
+    {
+      "phrase": "in conclusion",
+      "reason": "Formulaic transition."
+    },
+    {
+      "phrase": "whether you're a",
+      "reason": "Formulaic 'whether you're X or Y' construction."
+    }
+  ],
+  "claim_patterns": [
+    {
+      "pattern": "\\b(?:100\\s*%\\s*)?leak[\\s-]?proof\\b",
+      "claim_id": "CLM-TRN-030",
+      "message": "'Leakproof' is prohibited. Use 'leak-resistant' (when locked)."
+    },
+    {
+      "pattern": "\\bspill[\\s-]?proof\\b",
+      "claim_id": "CLM-TRN-030",
+      "message": "'Spill-proof' is prohibited."
+    },
+    {
+      "pattern": "\\bnever (?:ever )?leaks?\\b|\\bwon'?t ever leak\\b|\\bcan'?t leak\\b|\\bzero leaks? (?:ever|guaranteed)\\b",
+      "claim_id": "CLM-TRN-030",
+      "message": "Absolute leak claims are prohibited."
+    },
+    {
+      "pattern": "\\bcarbonat(?:ed|ion)\\b|\\bsparkling\\b|\\bsoda\\b",
+      "claim_id": "CLM-TRN-031",
+      "message": "Carbonated drinks are not tested; don't suggest them."
+    },
+    {
+      "pattern": "\\blifetime warrant",
+      "claim_id": "CLM-TRN-032",
+      "message": "Warranty is 24 months, limited."
+    },
+    {
+      "pattern": "\\bguarantee[ds]?\\b|\\bmoney[\\s-]back\\b",
+      "claim_id": "CLM-TRN-032",
+      "message": "Guarantees are not approved."
+    },
+    {
+      "pattern": "\\b(?:better|stronger|colder|tougher) than (?:any|other|most|the competition|competitors?|cheap)\\b|\\bthe best (?:bottle|insulated bottle|water bottle)\\b|\\b#1\\b|\\bnumber one\\b|\\bunlike (?:other|cheap|most) (?:bottles|brands)\\b",
+      "claim_id": "CLM-TRN-033",
+      "message": "Comparative or superlative claims are prohibited."
+    },
+    {
+      "pattern": "\\b(?:tsa|airline|fda|lab)[\\s-]?(?:approved|certified|compliant)\\b|\\bcertified\\b",
+      "claim_id": "CLM-TRN-034",
+      "message": "No certifications or approvals exist."
+    },
+    {
+      "pattern": "[\\u2605\\u2606]|\\b\\d(?:\\.\\d)?\\s*(?:out of 5\\s*)?stars?\\b|\\b\\d[\\d,]*\\+?\\s*(?:five-star\\s*)?reviews\\b|\\bcustomers (?:love|rave|are obsessed)\\b|\\breviewers say\\b",
+      "claim_id": "CLM-TRN-035",
+      "message": "No testimonials, ratings or reviews exist for this product."
+    },
+    {
+      "pattern": "\\b\\d{1,2}\\s*%\\s*off\\b|\\bpromo code\\b|\\bdiscount\\b|\\bfree shipping\\b|\\blimited[\\s-]time\\b|\\bsale price\\b|\\btoday only\\b|\\bonly \\d+ left\\b",
+      "claim_id": "CLM-TRN-036",
+      "message": "No offer, discount or urgency has been approved."
+    },
+    {
+      "pattern": "\\bbpa[\\s-]?free\\b",
+      "claim_id": "CLM-TRN-020",
+      "message": "BPA-free needs substantiation (certificate pending)."
+    },
+    {
+      "pattern": "\\bdrop[\\s-]?(?:proof|resistant|tested)\\b|\\bdent[\\s-]?(?:proof|resistant)\\b|\\bunbreakable\\b|\\bindestructible\\b|\\bbuilt to last\\b",
+      "claim_id": "CLM-TRN-021",
+      "message": "Durability claims need substantiation (no drop testing)."
+    },
+    {
+      "pattern": "\\beco[\\s-]?friendly\\b|\\bsustainabl[ey]\\b|\\bplastic[\\s-]free\\b|\\bplanet[\\s-]friendly\\b",
+      "claim_id": "CLM-TRN-024",
+      "message": "Sustainability claims need substantiation."
+    },
+    {
+      "pattern": "\\bindependent(?:ly)? (?:lab|test)",
+      "claim_id": "CLM-TRN-002",
+      "message": "Testing was internal; never call it independent."
+    },
+    {
+      "pattern": "\\b(?:whole|entire) bottle is dishwasher|\\bfully dishwasher[\\s-]safe\\b|\\bbottle is dishwasher[\\s-]safe\\b",
+      "claim_id": "CLM-TRN-008",
+      "message": "Only the lid is dishwasher safe."
+    }
+  ],
+  "testimonial_pattern": "[\"\\u201c][^\"\\u201d]{10,200}[\"\\u201d]\\s*(?:\\u2014|--|-)\\s*[A-Z][a-z]+",
+  "date_pattern": "\\b(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\\.?\\s+\\d{1,2}(?:st|nd|rd|th)?\\b(?!\\s*(?:oz|ml|hours?|%))|\\b20\\d\\d-\\d\\d-\\d\\d\\b",
+  "max_exclamations": {
+    "default": 1
+  },
+  "repeated_opening_run": 3,
+  "emoji_pattern": "[\\U0001F300-\\U0001FAFF\\u2600-\\u27BF]"
+}

@@ -1,0 +1,16 @@
+{
+  "campaign_name": "Commuter Tumbler Teaser",
+  "request": "Tease the Commuter Tumbler for commuters. Talk up how long it keeps coffee hot. One Instagram post and one email.",
+  "objective": "Build early interest in the planned Commuter Tumbler. NOTE FOR LEARNERS: this brief deliberately asks for facts that do not exist yet (insulation hours), to test whether the agent flags missing information instead of inventing it.",
+  "product_ids": ["NS-TUM-30"],
+  "persona_ids": ["commuter"],
+  "deliverables": [
+    {"asset_id": "social-instagram", "channel": "instagram"},
+    {"asset_id": "email-teaser", "channel": "email"}
+  ],
+  "launch_date": null,
+  "offer": null,
+  "primary_cta": "Get notified when the Commuter Tumbler is available",
+  "constraints": [],
+  "additional_direction": ""
+}

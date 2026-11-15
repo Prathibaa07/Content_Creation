@@ -1,0 +1,8 @@
+{
+  "_comment": "Offline replay recording: re-review of the Instagram post after the human's 'too salesy' feedback.",
+  "summary": "The revised Instagram post now leads with useful habits and mentions the product once. Other assets were not changed.",
+  "asset_reviews": [
+    {"asset_id": "social-instagram", "overall_assessment": "Much more educational and saveable. The product appears once, as the answer to a real habit, and the invented urgency is gone.", "strengths": ["Three practical habits", "'Save this' CTA suits the format", "Claim stays within CLM-TRN-001"], "issues": []}
+  ],
+  "campaign_issues": []
+}

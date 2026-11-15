@@ -1,0 +1,17 @@
+{
+  "campaign_name": "Transit Bottle for the Trail",
+  "request": "Same Transit Bottle launch, but aimed at our outdoor customers: weekend hikers and campers. A blog article, one Instagram post and an email.",
+  "objective": "Show outdoor customers where the Transit Bottle fits in their gear, without overselling it as an expedition bottle.",
+  "product_ids": ["NS-TRN-20"],
+  "persona_ids": ["outdoor-enthusiast"],
+  "deliverables": [
+    {"asset_id": "blog-article", "channel": "blog"},
+    {"asset_id": "social-instagram", "channel": "instagram"},
+    {"asset_id": "email-announcement", "channel": "email"}
+  ],
+  "launch_date": null,
+  "offer": null,
+  "primary_cta": "See how the Transit Bottle is built",
+  "constraints": ["No durability promises: no drop testing exists."],
+  "additional_direction": ""
+}

@@ -1,0 +1,15 @@
+{
+  "_comment": "Offline replay recording (hand-written sample, not a live model output).",
+  "title": "Lock it, flip it, bag it",
+  "content_markdown": "## Hook\n\n0:00-0:03 — A packed work bag is turned completely upside down and given a shake over a white desk. Nothing drips.\n\n## Shot list\n\n1. 0:00-0:03 — Bag upside down, shaken (hook).\n2. 0:03-0:07 — Close-up: hand screws the TwistLock lid on, then turns it a quarter turn until the markers line up. Audible click.\n3. 0:07-0:11 — Bottle dropped into the bag next to a laptop sleeve; zip closes.\n4. 0:11-0:16 — Quick montage: train door closing, bag on a desk, ice still in the bottle late in the afternoon.\n5. 0:16-0:20 — Bottle slides into a car cup holder.\n6. 0:20-0:25 — Product shot of all four colors; end card.\n\n## On-screen text\n\n- 0:00 \"Bag check.\"\n- 0:04 \"Closed isn't locked. This lid locks.\"\n- 0:12 \"Cold up to 24 hours\"\n- 0:17 \"Fits most car cup holders\"\n- 0:21 \"Leak-resistant when locked. Tested 200 times in our internal testing (cold water).\"\n- 0:23 \"Transit Bottle · coming soon\"\n\n## Voiceover\n\nOptional. If used: \"Most bottle leaks start with 'I thought it was closed.' The Transit Bottle's lid locks with a quarter turn you can feel. Lock it, bag it, forget about it.\"\n\n## Caption\n\nClosed isn't the same as locked. The Transit Bottle's TwistLock lid clicks into place, so it can ride inside your bag. Coming soon — follow for launch day. #NorthstarSupply #EverydayCarry #CommuterLife\n",
+  "claim_ids": [
+    "CLM-TRN-001",
+    "CLM-TRN-002",
+    "CLM-TRN-003",
+    "CLM-TRN-006",
+    "CLM-TRN-011"
+  ],
+  "open_questions": [
+    "Confirm test footage reflects the internal QA method."
+  ]
+}

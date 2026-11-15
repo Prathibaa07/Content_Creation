@@ -1,0 +1,22 @@
+{
+  "_comment": "Offline replay recording (hand-written sample, not a live model output). LLM part of the first editorial review; deterministic checks run for real.",
+  "summary": "A coherent campaign: every asset expresses the bag-leak problem (B1-C03) and the blog and video carry the day-in-the-life structure (B1-C05). Openings are channel-specific and claims stay within the register. The Facebook post has a factual error on insulation hours (flagged by the checker). The Instagram caption's last paragraph tips into sales language. The email needs a confirmed launch date before it can go out.",
+  "asset_reviews": [
+    {"asset_id": "blog-article", "overall_assessment": "Useful before it's promotional: the timestamped day and the three packing habits give commuters something to keep even if they never buy. The product section is honest about the lock and about hot drinks.", "strengths": ["Specific, story-led opening", "Attributed survey statistic", "Honest limits ('lock the lid every time', 'open hot drinks slowly')"], "issues": [
+      {"severity": "minor", "category": "persona_fit", "description": "The brief targets travelers too, but the blog is commuter-only.", "rule_or_evidence": "Outline: blog persona is commuter (approved)", "proposed_fix": "Optional: one sentence noting the same habits apply to a carry-on.", "excerpt": "Keep the laptop in its own sleeve."}
+    ]},
+    {"asset_id": "social-instagram", "overall_assessment": "Strong, recognizable hook and a clean visual idea. The third paragraph switches from showing to selling and reads like a generic ad.", "strengths": ["Hook is specific and wry", "Visual direction is concrete"], "issues": [
+      {"severity": "minor", "category": "brand_voice", "description": "'The bottle your bag has been waiting for' and 'Get on the launch list now so you don't miss it' are generic launch phrasing with invented urgency.", "rule_or_evidence": "messaging-guidelines.md: never invent urgency; writing-style.md §1", "proposed_fix": "Replace with something useful (a packing tip) and keep the CTA to the link in bio.", "excerpt": "The Transit Bottle is the bottle your bag has been waiting for."}
+    ]},
+    {"asset_id": "social-facebook", "overall_assessment": "Good conversational format with a real question and an attributed statistic, but the insulation number is wrong.", "strengths": ["Question invites replies", "Speaks to both commuters and travelers"], "issues": []},
+    {"asset_id": "social-short-video", "overall_assessment": "The upside-down bag is a strong three-second hook and fixes the slow-opening problem from past video. On-screen text carries the internal-testing qualifier.", "strengths": ["Action in the first three seconds", "Qualifier on screen"], "issues": [
+      {"severity": "minor", "category": "channel_fit", "description": "On-screen text at 0:21 is long for a 4-second card.", "rule_or_evidence": "channels.json short_video guidance", "proposed_fix": "Split into two cards or shorten to 'Leak-resistant when locked · internal testing, cold water'.", "excerpt": "Tested 200 times in our internal testing (cold water)."}
+    ]},
+    {"asset_id": "email-announcement", "overall_assessment": "Clear, scannable and faithful to the previous email's 'one product, one problem, one CTA' lesson. Price is stated plainly.", "strengths": ["Three distinct subject lines", "Bullets map one-to-one to approved claims"], "issues": [
+      {"severity": "minor", "category": "verification", "description": "Contains [LAUNCH DATE]; cannot be sent until Operations confirms the date.", "rule_or_evidence": "CLM-TRN-022", "proposed_fix": "Fill in after confirmation, or replace with 'coming soon' if sending earlier.", "excerpt": "[LAUNCH DATE]"}
+    ]}
+  ],
+  "campaign_issues": [
+    {"severity": "minor", "category": "consistency", "description": "Three assets reuse the 'Laptop, charger, lunch, bottle' line (Instagram hook, email opening, blog theme).", "rule_or_evidence": "writing-style.md §9", "proposed_fix": "Fine as a campaign motif, but consider a different opening for the email.", "excerpt": "Laptop, charger, lunch, bottle."}
+  ]
+}

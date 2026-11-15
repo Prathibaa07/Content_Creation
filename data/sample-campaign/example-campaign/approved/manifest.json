@@ -1,0 +1,153 @@
+{
+  "campaign_id": "transit-bottle-launch-20261115-9ee5",
+  "campaign_name": "Transit Bottle Launch",
+  "exported_at": "2026-11-15T23:16:58+00:00",
+  "notice": "Exported for human use only. Nothing in this folder has been published, posted, sent or scheduled by the agent.",
+  "fictional_data": true,
+  "original_request": "We're launching our new leak-resistant insulated bottle next week. I need a complete content campaign: a blog article, three social media posts, and an email announcement. Our main audience is commuters and travelers.",
+  "products": [
+    "NS-TRN-20"
+  ],
+  "personas": [
+    "commuter",
+    "traveler"
+  ],
+  "selected_concepts": [
+    {
+      "concept_id": "B1-C03",
+      "title": "Stop Ruining Your Work Bag",
+      "hook": "Your water bottle shouldn't be the most dangerous thing in your work bag.",
+      "target_persona": "commuter"
+    },
+    {
+      "concept_id": "B1-C05",
+      "title": "A Day in the Life of a Commuter",
+      "hook": "6:50 a.m., ice in. 6:10 p.m., still ice. Here's everything that happened in between.",
+      "target_persona": "commuter"
+    }
+  ],
+  "approved_outline_version": 1,
+  "approval": {
+    "approver": "Alex Figura",
+    "approved_at": "2026-11-15T23:16:58+00:00",
+    "decision_id": "D005",
+    "acknowledged_issues": [],
+    "note": "Fill [LAUNCH DATE] before sending the email"
+  },
+  "excluded_assets": [],
+  "assets": [
+    {
+      "asset_id": "blog-article",
+      "channel": "blog",
+      "title": "What Happens to Your Water Bottle Between 6:50 a.m. and 6:10 p.m.",
+      "approved_version": 1,
+      "file": "01-blog-article.md",
+      "source_file": "versions/blog-article/v001.md",
+      "sha256": "9eae46aed640edc5616ecae5510a56a9deb7317bde55cebea9e2645d21b96d01",
+      "word_count": 759,
+      "claim_ids": [
+        "CLM-RES-001",
+        "CLM-RES-002",
+        "CLM-TRN-001",
+        "CLM-TRN-002",
+        "CLM-TRN-003",
+        "CLM-TRN-004",
+        "CLM-TRN-006",
+        "CLM-TRN-008",
+        "CLM-TRN-010",
+        "CLM-TRN-013"
+      ],
+      "open_questions": [
+        "Launch-updates page URL needed for the CTA link."
+      ],
+      "versions_created": 1
+    },
+    {
+      "asset_id": "email-announcement",
+      "channel": "email",
+      "title": "Meet the Transit Bottle",
+      "approved_version": 1,
+      "file": "02-email-announcement.md",
+      "source_file": "versions/email-announcement/v001.md",
+      "sha256": "d361a1d66e9675de025b194fef741eeaaf5dddbd4773f832725dcb30740a0ef7",
+      "word_count": 270,
+      "claim_ids": [
+        "CLM-RES-001",
+        "CLM-RES-002",
+        "CLM-TRN-001",
+        "CLM-TRN-002",
+        "CLM-TRN-003",
+        "CLM-TRN-004",
+        "CLM-TRN-006",
+        "CLM-TRN-008",
+        "CLM-TRN-010",
+        "CLM-TRN-011",
+        "CLM-TRN-013"
+      ],
+      "open_questions": [
+        "[LAUNCH DATE] must be filled in once Operations confirms.",
+        "Launch-updates page URL for the button."
+      ],
+      "versions_created": 1
+    },
+    {
+      "asset_id": "social-facebook",
+      "channel": "facebook",
+      "title": "Where does your bottle ride?",
+      "approved_version": 2,
+      "file": "03-social-facebook.md",
+      "source_file": "versions/social-facebook/v002.md",
+      "sha256": "bea1ba09aa098a51714e66c44686076b1ea311b6c129779d9c31e6a9b272424d",
+      "word_count": 180,
+      "claim_ids": [
+        "CLM-RES-001",
+        "CLM-TRN-001",
+        "CLM-TRN-003"
+      ],
+      "open_questions": [],
+      "versions_created": 2
+    },
+    {
+      "asset_id": "social-instagram",
+      "channel": "instagram",
+      "title": "Bag check",
+      "approved_version": 2,
+      "file": "04-social-instagram.md",
+      "source_file": "versions/social-instagram/v002.md",
+      "sha256": "e9d859b9e0a5e5ef6fcce849527801cf6d31cd0b9d23a56fd4cbb9b10250c52f",
+      "word_count": 193,
+      "claim_ids": [
+        "CLM-TRN-001"
+      ],
+      "open_questions": [],
+      "versions_created": 2
+    },
+    {
+      "asset_id": "social-short-video",
+      "channel": "short_video",
+      "title": "Lock it, flip it, bag it",
+      "approved_version": 1,
+      "file": "05-social-short-video.md",
+      "source_file": "versions/social-short-video/v001.md",
+      "sha256": "a0645c478702e498dd9280d9ffd0574f9fcef1214ca8b5fe2c99b7a0c1a3b642",
+      "word_count": 231,
+      "claim_ids": [
+        "CLM-TRN-001",
+        "CLM-TRN-002",
+        "CLM-TRN-003",
+        "CLM-TRN-006",
+        "CLM-TRN-011"
+      ],
+      "open_questions": [
+        "Confirm test footage reflects the internal QA method."
+      ],
+      "versions_created": 1
+    }
+  ],
+  "generated_by": {
+    "backend": "offline-replay",
+    "model_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

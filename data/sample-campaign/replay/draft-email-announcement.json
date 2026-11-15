@@ -1,0 +1,22 @@
+{
+  "_comment": "Offline replay recording (hand-written sample, not a live model output).",
+  "title": "Meet the Transit Bottle",
+  "content_markdown": "## Subject line options\n\n- Meet the bottle with a lid that locks\n- Your work bag called. It wants a dry commute.\n- New from Northstar: the Transit Bottle\n\n## Preview text\n\nA quarter-turn lock you can feel, so the bottle can ride inside your bag.\n\n## Body\n\nHi there,\n\nLaptop, charger, lunch, bottle. Most of us pack the same four things every morning, and only one of them can ruin the other three.\n\nIn our 2026 survey of 312 subscribers, 41% said a water bottle had leaked inside a bag at least once in the past year. When we looked at our own support inbox, the story was usually the same: \"I thought it was closed.\"\n\nSo we designed the **Transit Leak-Resistant Insulated Bottle** around the lid.\n\n- **A lid that locks.** Screw on the TwistLock lid, then turn it a quarter turn until it clicks. When it's locked, it's leak-resistant. In our internal testing, it went through 200 rounds of flipping and shaking with cold water and the lid locked, with no leaks.\n- **Cold for up to 24 hours, hot for up to 10.** Double-wall vacuum insulation, and no condensation on the outside.\n- **Sized for a bag.** 20 oz, and the base fits most car cup holders.\n- **Simple care.** Lid in the top rack of the dishwasher, body washed by hand.\n\nIt's $38 in Harbor Navy, Slate, Fog and Pine, and it's coming soon: [LAUNCH DATE].\n\nWhether you're on a train every morning or living out of a carry-on this month, we think it's the bottle that finally belongs inside your bag.\n\nThe Northstar team\n\n## CTA\n\n**Button:** Join the launch-updates list → Transit Bottle page\n",
+  "claim_ids": [
+    "CLM-RES-001",
+    "CLM-RES-002",
+    "CLM-TRN-001",
+    "CLM-TRN-002",
+    "CLM-TRN-003",
+    "CLM-TRN-004",
+    "CLM-TRN-006",
+    "CLM-TRN-008",
+    "CLM-TRN-010",
+    "CLM-TRN-011",
+    "CLM-TRN-013"
+  ],
+  "open_questions": [
+    "[LAUNCH DATE] must be filled in once Operations confirms.",
+    "Launch-updates page URL for the button."
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "_comment": "Offline replay recording: re-review of the auto-revised Facebook post only.",
+  "summary": "The insulation claim now matches CLM-TRN-003. No other changes were needed.",
+  "asset_reviews": [
+    {"asset_id": "social-facebook", "overall_assessment": "Fixed: 'up to 24 hours' is the approved claim. The post is conversational, attributed and channel-appropriate.", "strengths": ["Correct, qualified insulation claim", "Clear CTA"], "issues": []}
+  ],
+  "campaign_issues": []
+}

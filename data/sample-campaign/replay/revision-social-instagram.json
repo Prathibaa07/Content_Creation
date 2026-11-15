@@ -1,0 +1,13 @@
+{
+  "_comment": "Offline replay recording (hand-written sample, not a live model output).",
+  "content_markdown": "## Visual direction\n\nCarousel, three slides, overhead on a wooden floor.\n1. An open work bag: laptop in a sleeve, charger, lunch container, and a Transit Bottle in Harbor Navy lying on its side.\n2. Close-up of two hands on the TwistLock lid, with the two small markers lined up and the text \"closed ≠ locked\".\n3. Three quick habits written on index cards next to the bag.\n\n## Caption\n\nBag check: laptop, charger, lunch, bottle. Only one of those should ever be wet. 🎒\n\nMost bag leaks start with \"I thought it was closed.\" A cap can feel snug and still be a quarter turn short. Three habits that help, whatever bottle you carry:\n\n1. Close the lid while you're looking at it, not on the way out the door.\n2. Keep your laptop in its own sleeve.\n3. Put the bottle in the outer compartment, away from electronics.\n\nWe designed the Transit Bottle's TwistLock lid around habit #1: it locks with a quarter turn you can feel, and it's leak-resistant when locked. Coming soon.\n\nSave this for your next bag check. Launch updates are at the link in bio.\n\n## Hashtags\n\n#NorthstarSupply #CommuterLife #WorkBag #EverydayCarry #PackingTips\n",
+  "change_summary": "Rewrote the caption around three practical bag-packing habits so it teaches before it sells; the product now appears once as the answer to habit #1. Removed the salesy 'the bottle your bag has been waiting for' and 'get on the launch list now so you don't miss it' lines. Kept the hook, the leak-resistant claim, the CTA destination and the hashtag count. Updated the visual direction to a carousel that shows the habits.",
+  "sections_changed": [
+    "Visual direction",
+    "Caption",
+    "Hashtags"
+  ],
+  "claim_ids": [
+    "CLM-TRN-001"
+  ]
+}

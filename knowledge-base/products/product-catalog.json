@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "company": "Northstar Supply (fictional)",
+  "last_reviewed": "2026-11-10",
+  "notes": "Authoritative, machine-readable product facts and marketing-claim register. The agent may only state product facts that appear here as approved claims. knowledge-base/products/product-claims.md is the human-readable version and must stay in sync (python run.py doctor checks this).",
+  "products": [
+    {
+      "product_id": "NS-TRN-20",
+      "name": "Transit Leak-Resistant Insulated Bottle 20 oz",
+      "short_name": "Transit Bottle",
+      "category": "bottles",
+      "status": "launching",
+      "price_usd": 38.0,
+      "launch_date": null,
+      "launch_date_note": "Not confirmed. Product team targets the week of 2026-11-23, pending Operations sign-off on inbound inventory. Do not publish a date until Operations confirms it.",
+      "colors": ["Harbor Navy", "Slate", "Fog", "Pine"],
+      "detail_document": "kb/products/insulated-bottle",
+      "specs": {
+        "capacity": "20 oz (591 ml)",
+        "height": "9.6 in",
+        "base_diameter": "2.9 in (74 mm)",
+        "mouth_opening": "2.2 in",
+        "weight_empty": "12.3 oz (349 g)",
+        "body_material": "18/8 stainless steel, double-wall vacuum insulation, powder-coat finish",
+        "lid": "TwistLock lid: polypropylene shell, food-grade silicone gasket, quarter-turn lock, integrated carry loop",
+        "insulation_performance": "Cold up to 24 hours, hot up to 10 hours (internal testing, 72 F room)",
+        "care": "Lid top-rack dishwasher safe; body hand-wash only",
+        "warranty_months": 24
+      },
+      "features": [
+        "TwistLock lid with silicone gasket and quarter-turn lock",
+        "Double-wall vacuum insulation",
+        "No outside condensation with cold drinks",
+        "Integrated carry loop on the lid",
+        "Base fits most car cup holders",
+        "Wide mouth fits standard ice cubes"
+      ],
+      "limitations": [
+        "Leak resistance applies only when the lid is fully closed and locked.",
+        "Leak testing used cold water. Not tested or recommended for carbonated drinks.",
+        "Hot liquids can build pressure; open slowly. Do not claim leak resistance for hot drinks under pressure.",
+        "Body is not dishwasher safe (hand-wash only).",
+        "No drop or dent testing has been performed.",
+        "Compatibility with the Flip Straw Lid (NS-LID-STR) has not been tested.",
+        "No customer reviews exist yet; the product has not launched."
+      ],
+      "allowed_numbers": {
+        "capacity_oz": [20],
+        "capacity_ml": [591],
+        "hours": [24, 10],
+        "weight_oz": [12.3],
+        "weight_g": [349],
+        "inches": [9.6, 2.9, 2.2],
+        "mm": [74],
+        "price_usd": [38],
+        "warranty_months": [24],
+        "warranty_years": [2],
+        "test_cycles": [200]
+      },
+      "claims": [
+        {"claim_id": "CLM-TRN-001", "status": "approved", "text": "Leak-resistant TwistLock lid: a silicone gasket and a quarter-turn lock help keep drinks inside the bottle when the lid is fully closed and locked.", "qualifier": "Say 'leak-resistant', never 'leakproof'. Mention that the lid must be closed and locked when describing leak resistance in detail.", "evidence": ["src/qa-leak-test-2026-014"]},
+        {"claim_id": "CLM-TRN-002", "status": "approved", "text": "In Northstar's internal testing, the Transit Bottle went through 200 inversion-and-shake cycles with cold water and the lid locked, with no leaks.", "qualifier": "Always attribute to Northstar's internal testing and mention cold water. Never call it independent or certified testing.", "evidence": ["src/qa-leak-test-2026-014"]},
+        {"claim_id": "CLM-TRN-003", "status": "approved", "text": "Double-wall vacuum insulation keeps drinks cold for up to 24 hours and hot for up to 10 hours.", "qualifier": "Always say 'up to'. Results come from internal testing at a 72 F room temperature.", "evidence": ["src/insulation-test-2026-011"]},
+        {"claim_id": "CLM-TRN-004", "status": "approved", "text": "Double-wall construction means no condensation on the outside of the bottle with cold drinks.", "qualifier": "", "evidence": ["src/insulation-test-2026-011"]},
+        {"claim_id": "CLM-TRN-005", "status": "approved", "text": "18/8 stainless steel body with a powder-coat finish.", "qualifier": "", "evidence": ["kb/products/insulated-bottle"]},
+        {"claim_id": "CLM-TRN-006", "status": "approved", "text": "The 2.9 in (74 mm) base fits most car cup holders.", "qualifier": "Say 'most', not 'all'.", "evidence": ["kb/products/insulated-bottle"]},
+        {"claim_id": "CLM-TRN-007", "status": "approved", "text": "Integrated carry loop on the lid.", "qualifier": "", "evidence": ["kb/products/insulated-bottle"]},
+        {"claim_id": "CLM-TRN-008", "status": "approved", "text": "The lid is top-rack dishwasher safe; the body is hand-wash only.", "qualifier": "Never say the whole bottle is dishwasher safe.", "evidence": ["kb/products/insulated-bottle"]},
+        {"claim_id": "CLM-TRN-009", "status": "approved", "text": "Covered by Northstar's 24-month limited warranty against manufacturing defects.", "qualifier": "It is a limited warranty for manufacturing defects. It does not cover accidental damage, misuse or normal wear.", "evidence": ["kb/products/insulated-bottle"]},
+        {"claim_id": "CLM-TRN-010", "status": "approved", "text": "Price: $38.", "qualifier": "No launch discount or promo code has been approved.", "evidence": ["kb/products/insulated-bottle"]},
+        {"claim_id": "CLM-TRN-011", "status": "approved", "text": "Available in four colors: Harbor Navy, Slate, Fog and Pine.", "qualifier": "", "evidence": ["kb/products/insulated-bottle"]},
+        {"claim_id": "CLM-TRN-012", "status": "approved", "text": "Weighs 12.3 oz (349 g) empty.", "qualifier": "Do not call it 'ultralight' or the 'lightest'.", "evidence": ["kb/products/insulated-bottle"]},
+        {"claim_id": "CLM-TRN-013", "status": "approved", "text": "Holds 20 oz (591 ml) and stands 9.6 in tall.", "qualifier": "", "evidence": ["kb/products/insulated-bottle"]},
+        {"claim_id": "CLM-TRN-014", "status": "approved", "text": "The 2.2 in mouth fits standard ice cubes.", "qualifier": "", "evidence": ["kb/products/insulated-bottle"]},
+        {"claim_id": "CLM-TRN-020", "status": "needs_substantiation", "text": "BPA-free lid.", "qualifier": "Supplier material certificate requested 2026-10-28, not yet received. Do not use until Product confirms.", "evidence": ["src/product-launch-notes"]},
+        {"claim_id": "CLM-TRN-021", "status": "needs_substantiation", "text": "Durable, drop-resistant or dent-resistant.", "qualifier": "No drop or dent testing has been performed. You may describe the stainless steel body and powder-coat finish factually.", "evidence": ["src/product-launch-notes"]},
+        {"claim_id": "CLM-TRN-022", "status": "needs_substantiation", "text": "Launch date or 'available on <date>'.", "qualifier": "Target is the week of 2026-11-23 but Operations has not confirmed. Use 'coming soon' or a placeholder like [LAUNCH DATE] until confirmed.", "evidence": ["src/product-launch-notes"]},
+        {"claim_id": "CLM-TRN-023", "status": "needs_substantiation", "text": "Compatible with the Flip Straw Lid (NS-LID-STR).", "qualifier": "Not tested.", "evidence": ["src/product-launch-notes"]},
+        {"claim_id": "CLM-TRN-024", "status": "needs_substantiation", "text": "Eco-friendly, sustainable or plastic-free.", "qualifier": "No lifecycle or sustainability data is available.", "evidence": []},
+        {"claim_id": "CLM-TRN-030", "status": "prohibited", "text": "Leakproof, 100% leakproof, spill-proof, or 'never leaks'.", "qualifier": "Testing supports 'leak-resistant' only, and only with the lid locked.", "evidence": ["src/qa-leak-test-2026-014"]},
+        {"claim_id": "CLM-TRN-031", "status": "prohibited", "text": "Safe or leak-resistant with carbonated drinks, or with hot drinks under pressure.", "qualifier": "Not tested; hot liquids can build pressure.", "evidence": ["src/qa-leak-test-2026-014"]},
+        {"claim_id": "CLM-TRN-032", "status": "prohibited", "text": "Lifetime warranty, money-back guarantee, or any performance guarantee.", "qualifier": "The warranty is 24 months, limited, manufacturing defects only.", "evidence": ["kb/products/insulated-bottle"]},
+        {"claim_id": "CLM-TRN-033", "status": "prohibited", "text": "Comparisons with named or unnamed competitors ('better than other brands', 'the best bottle').", "qualifier": "No comparative testing exists.", "evidence": []},
+        {"claim_id": "CLM-TRN-034", "status": "prohibited", "text": "Certifications or approvals (TSA-approved, airline-approved, FDA-approved, lab-certified).", "qualifier": "No certifications exist.", "evidence": []},
+        {"claim_id": "CLM-TRN-035", "status": "prohibited", "text": "Customer testimonials, star ratings or review counts.", "qualifier": "The product has not launched; no reviews exist. Never invent quotes.", "evidence": []},
+        {"claim_id": "CLM-TRN-036", "status": "prohibited", "text": "Launch discounts, promo codes, free-shipping offers or limited-time pricing.", "qualifier": "No offer has been approved for this launch.", "evidence": ["src/product-launch-notes"]}
+      ]
+    },
+    {
+      "product_id": "NS-BTL-24",
+      "name": "Trailhead Insulated Bottle 24 oz",
+      "short_name": "Trailhead Bottle",
+      "category": "bottles",
+      "status": "active",
+      "price_usd": 34.0,
+      "launch_date": "2025-04-01",
+      "colors": ["Granite", "Sage", "Sand"],
+      "detail_document": "kb/products/insulated-bottle",
+      "specs": {
+        "capacity": "24 oz",
+        "body_material": "18/8 stainless steel, double-wall vacuum insulation",
+        "lid": "Standard screw cap with carry loop (not marketed as leak-resistant)",
+        "insulation_performance": "Cold up to 24 hours, hot up to 12 hours",
+        "base_diameter": "2.9 in (74 mm)",
+        "care": "Lid top-rack dishwasher safe; body hand-wash only",
+        "warranty_months": 24
+      },
+      "features": ["Double-wall vacuum insulation", "Screw cap with carry loop", "Fits most car cup holders"],
+      "limitations": ["The screw cap is not marketed as leak-resistant."],
+      "allowed_numbers": {
+        "capacity_oz": [24],
+        "hours": [24, 12],
+        "inches": [2.9],
+        "mm": [74],
+        "price_usd": [34],
+        "warranty_months": [24],
+        "warranty_years": [2]
+      },
+      "claims": [
+        {"claim_id": "CLM-BTL-001", "status": "approved", "text": "Keeps drinks cold for up to 24 hours and hot for up to 12 hours.", "qualifier": "Always say 'up to'.", "evidence": ["kb/products/insulated-bottle"]},
+        {"claim_id": "CLM-BTL-002", "status": "approved", "text": "Holds 24 oz; price $34.", "qualifier": "", "evidence": ["kb/products/insulated-bottle"]},
+        {"claim_id": "CLM-BTL-003", "status": "approved", "text": "Covered by Northstar's 24-month limited warranty against manufacturing defects.", "qualifier": "", "evidence": ["kb/products/insulated-bottle"]},
+        {"claim_id": "CLM-BTL-030", "status": "prohibited", "text": "Leak-resistant or leakproof.", "qualifier": "The Trailhead screw cap is not marketed as leak-resistant.", "evidence": []}
+      ]
+    },
+    {
+      "product_id": "NS-TUM-30",
+      "name": "Commuter Tumbler 30 oz",
+      "short_name": "Commuter Tumbler",
+      "category": "drinkware",
+      "status": "planned",
+      "price_usd": 29.0,
+      "launch_date": null,
+      "launch_date_note": "Spring 2027 target; not confirmed.",
+      "colors": ["Harbor Navy", "Fog"],
+      "detail_document": null,
+      "specs": {
+        "capacity": "30 oz",
+        "body_material": "Stainless steel, double-wall (grade not yet confirmed by supplier)",
+        "lid": "Slide lid, splash-resistant. NOT leak-resistant.",
+        "insulation_performance": null,
+        "care": null,
+        "warranty_months": null
+      },
+      "features": ["Slide lid", "Handle"],
+      "limitations": ["Insulation testing not yet performed.", "Care instructions not finalized.", "Warranty term not set."],
+      "allowed_numbers": {"capacity_oz": [30], "price_usd": [29]},
+      "claims": [
+        {"claim_id": "CLM-TUM-001", "status": "approved", "text": "Holds 30 oz; planned price $29.", "qualifier": "Planned price; confirm before launch.", "evidence": []},
+        {"claim_id": "CLM-TUM-020", "status": "needs_substantiation", "text": "Insulation performance (hours hot or cold).", "qualifier": "Not tested yet.", "evidence": []},
+        {"claim_id": "CLM-TUM-030", "status": "prohibited", "text": "Leak-resistant or leakproof.", "qualifier": "The slide lid is splash-resistant only.", "evidence": []}
+      ]
+    },
+    {
+      "product_id": "NS-LID-STR",
+      "name": "Flip Straw Lid",
+      "short_name": "Flip Straw Lid",
+      "category": "accessories",
+      "status": "active",
+      "price_usd": 12.0,
+      "launch_date": "2025-06-01",
+      "colors": ["Black"],
+      "detail_document": null,
+      "specs": {"compatibility": "Trailhead Insulated Bottle 24 oz (NS-BTL-24). Transit Bottle compatibility not tested.", "care": "Top-rack dishwasher safe"},
+      "features": ["Flip-up straw", "Carry handle"],
+      "limitations": ["Not leak-resistant when the straw is open."],
+      "allowed_numbers": {"price_usd": [12]},
+      "claims": [
+        {"claim_id": "CLM-LID-001", "status": "approved", "text": "Fits the Trailhead Insulated Bottle 24 oz; $12.", "qualifier": "", "evidence": []}
+      ]
+    },
+    {
+      "product_id": "NS-BAG-LUN",
+      "name": "Basecamp Lunch Bag",
+      "short_name": "Basecamp Lunch Bag",
+      "category": "bags",
+      "status": "active",
+      "price_usd": 32.0,
+      "launch_date": "2025-03-01",
+      "colors": ["Charcoal", "Olive"],
+      "detail_document": null,
+      "specs": {"capacity": "8 liters", "lining": "Wipe-clean insulated lining", "pocket": "Exterior bottle sleeve fits bottles up to 3 in wide"},
+      "features": ["Insulated lining", "Exterior bottle sleeve"],
+      "limitations": [],
+      "allowed_numbers": {"price_usd": [32], "liters": [8], "inches": [3]},
+      "claims": [
+        {"claim_id": "CLM-BAG-001", "status": "approved", "text": "8-liter insulated lunch bag with a wipe-clean lining and an exterior bottle sleeve; $32.", "qualifier": "", "evidence": []}
+      ]
+    }
+  ],
+  "research_claims": [
+    {"claim_id": "CLM-RES-001", "status": "approved", "text": "In Northstar's 2026 subscriber survey of 312 respondents, 41% said a water bottle had leaked inside a bag at least once in the past year.", "qualifier": "Always attribute to Northstar's subscriber survey and keep the respondent count nearby. Do not generalize to 'most people' or 'commuters everywhere'.", "evidence": ["src/subscriber-survey-2026"], "allowed_numbers": {"percent": [41], "respondents": [312], "year": [2026]}},
+    {"claim_id": "CLM-RES-002", "status": "approved", "text": "Bag leaks were the second most common product complaint about the Trailhead Bottle's screw cap in 2025-2026 support tickets.", "qualifier": "Internal support data. Do not quote individual customers.", "evidence": ["src/support-ticket-themes"], "allowed_numbers": {}}
+  ]
+}
